@@ -2,20 +2,24 @@
 
 This file documents the 5 requested agent/skill ecosystems (+ local `design-taste-frontend`) inspected on `2026-12-16`, what each provides, exact Antigravity CLI (`agy`) setup commands, and how to combine them when building Phase 2 from [`RESEARCH_AND_SPEC.md`](file:///d:/newpc/RESEARCH_AND_SPEC.md) and [`data/apps.json`](file:///d:/newpc/data/apps.json).
 
-> **Note:** No global plugins or system configs were auto-installed during Phase 1 so you stay in full control. Run the commands below once you switch to `agy` CLI (or install project-locally into `d:\newpc\.agents\`).
+> **Installed & Connected Status (verified `2026-12-16`):**
+> - **Connected globally for both Antigravity IDE & `agy` CLI (`C:\Users\Lenovo\.gemini\config\`):** `egm` (`0.2.0`), `ponytail` (`5.4.0`), `ecc` (`--target antigravity-home --profile minimal`), `unslop`, `design-taste-frontend`, and `reverse-engineer-anything` (skill + `rea` CLI).
+> - **Two minor local notes:**
+>   1. `agy.exe` (`1.5.31`) lives at `C:\Users\Lenovo\.gemini\bin\agy.exe` (not yet in your `PATH`; run `& "$env:USERPROFILE\.gemini\bin\agy.exe"` or add that folder to `PATH`).
+>   2. `rea` MCP registration (`rea setup --client antigravity`) requires Node.js `>=24.22.1` (currently `24.11.1` on this PC); the `reverse-engineer-anything` skill and `rea` CLI fallback work immediately.
 
 ---
 
 ## 1. Summary Matrix
 
-| Ecosystem | Repository / Source | What It Does | Status on This PC | Recommended Install for `agy` CLI |
+| Ecosystem | Repository / Source | What It Does | Status on This PC | Install / Location |
 | :--- | :--- | :--- | :--- | :--- |
-| **ECC** | [`affaan-m/ECC`](https://github.com/affaan-m/ecc) | 72 specialist agents, 328 skills, 99 commands, memory, hooks & AgentShield security | Not installed yet | Clone + `.\install.ps1 --target antigravity` (project `.agents/`) or `--target antigravity-home` |
-| **EGM** (`elephant-goldfish-model`) | [`google/elephant-goldfish-model`](https://github.com/google/elephant-goldfish-model) | **Elephant** drafts specs with full context; **Goldfish** stateless reviewers audit blind spots | Not installed yet | `agy plugin install https://github.com/google/elephant-goldfish-model` |
-| **unslop** | [`heydamir/unslop`](https://github.com/heydamir/unslop) | Redline design audit that strips generic AI UI slop (gradients, glows, uneven spacing) | Not installed yet | Clone + copy `skills/unslop` into `.agents/skills/` or `~/.gemini/config/skills/` |
-| **Ponytail** | [`DietrichGebert/ponytail`](https://github.com/dietrichgebert/ponytail) | Forces minimal, zero-bloat code ("the best code is the code you never wrote") | Not installed yet | `agy plugin install https://github.com/DietrichGebert/ponytail` + copy `AGENTS.md` |
-| **REA** (`reverse-engineer-anything`) | `rea-agents@6.7.0` | Binary/Electron/ASAR/archive/network-capture reverse engineering (207 tools) | **Skill already installed** at `C:\Users\Lenovo\.agents\skills\reverse-engineer-anything` | `npx -y rea-agents@6.7.0 doctor --client antigravity --json` then `setup --client antigravity --yes` (only if MCP needed) |
-| **design-taste-frontend** | `tasteskill 2.5.1` | Anti-slop web builder + Playwright/browser finish gate at `1440/1024/768/390` | **Skill already installed** at `C:\Users\Lenovo\.agents\skills\design-taste-frontend` | Already active automatically in Antigravity! |
+| **ECC** | [`affaan-m/ECC`](https://github.com/affaan-m/ecc) | Specialist agents, skills, commands, rules & workflow quality gates | **Installed & enabled** | `C:\Users\Lenovo\.gemini\config\plugins\ecc` (`--target antigravity-home --profile minimal`) |
+| **EGM** (`elephant-goldfish-model`) | [`google/elephant-goldfish-model`](https://github.com/google/elephant-goldfish-model) | **Elephant** drafts specs with full context; **Goldfish** stateless reviewers audit blind spots | **Installed & enabled** (`0.2.0`) | `C:\Users\Lenovo\.gemini\config\plugins\egm` (9 skills, 10 agents) |
+| **unslop** | [`heydamir/unslop`](https://github.com/heydamir/unslop) | Redline design audit that strips generic AI UI slop (gradients, glows, uneven spacing) | **Installed** | `C:\Users\Lenovo\.gemini\config\skills\unslop` |
+| **Ponytail** | [`DietrichGebert/ponytail`](https://github.com/dietrichgebert/ponytail) | Forces minimal, zero-bloat code ("the best code is the code you never wrote") | **Installed & enabled** (`5.4.0`) | `C:\Users\Lenovo\.gemini\config\plugins\ponytail` (7 skills) |
+| **REA** (`reverse-engineer-anything`) | `rea-agents@6.7.0` | Binary/Electron/ASAR/archive/network-capture reverse engineering (207 tools) | **Skill + CLI installed** (MCP needs Node `>=24.22.1`) | `C:\Users\Lenovo\.gemini\config\skills\reverse-engineer-anything` + `rea.cmd` |
+| **design-taste-frontend** | `tasteskill 2.5.1` | Anti-slop web builder + Playwright/browser finish gate at `1440/1024/768/390` | **Installed** | `C:\Users\Lenovo\.gemini\config\skills\design-taste-frontend` |
 
 ---
 
