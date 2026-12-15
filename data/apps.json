@@ -1,0 +1,967 @@
+[
+  {
+    "id": "unigetui",
+    "name": "UniGetUI",
+    "category": "Package managers",
+    "winget_id": "Devolutions.UniGetUI",
+    "summary": "Clean GUI wrapper to install, update, and batch-manage WinGet, Scoop, Chocolatey, Pip, and npm packages in one place.",
+    "license": "open source",
+    "latest_release": "2026-12-09",
+    "version": "2027.1.0",
+    "recommended": true,
+    "sources": [
+      "https://www.reddit.com/r/sysadmin/comments/1kxh2w5/i_just_discovered_unigetui_for_windows_what_other/",
+      "https://www.windowscentral.com/microsoft/windows-11/top-10-open-source-windows11-apps-recommended-by-reddit",
+      "https://github.com/Devolutions/UniGetUI/releases/tag/v2027.1.0"
+    ],
+    "presets": ["developer", "developer-no-ai"]
+  },
+  {
+    "id": "chocolatey",
+    "name": "Chocolatey",
+    "category": "Package managers",
+    "winget_id": "Chocolatey.Chocolatey",
+    "summary": "Battle-tested Windows CLI package manager favored by sysadmins for scripted workstation provisioning and enterprise apps.",
+    "license": "open source",
+    "latest_release": "2026-12-09",
+    "version": "2.8.0.0",
+    "recommended": false,
+    "sources": [
+      "https://www.reddit.com/r/sysadmin/comments/1kxh2w5/i_just_discovered_unigetui_for_windows_what_other/",
+      "https://github.com/chocolatey/choco/releases/tag/2.8.0"
+    ],
+    "presets": []
+  },
+  {
+    "id": "topgrade",
+    "name": "Topgrade",
+    "category": "Package managers",
+    "winget_id": "topgrade-rs.topgrade",
+    "summary": "Single-command CLI updater that upgrades WinGet, Scoop, Chocolatey, WSL, cargo, pip, and npm packages together.",
+    "license": "open source",
+    "latest_release": "2026-12-06",
+    "version": "18.0.0",
+    "recommended": false,
+    "sources": [
+      "https://www.reddit.com/r/Windows11/comments/1jxjfmx/list_lets_talk_about_the_software_you_cant_live/",
+      "https://github.com/topgrade-rs/topgrade/releases/tag/v18.0.0"
+    ],
+    "presets": []
+  },
+  {
+    "id": "rscoop",
+    "name": "Rscoop",
+    "category": "Package managers",
+    "winget_id": "AmarBego.Rscoop",
+    "summary": "Fast Rust/Tauri desktop GUI for the Scoop package manager with bucket browsing and keyboard-first search.",
+    "license": "open source",
+    "latest_release": "2026-11-06",
+    "version": "1.12.0",
+    "recommended": false,
+    "sources": [
+      "https://github.com/AmarBego/Rscoop",
+      "https://github.com/AmarBego/Rscoop/releases/tag/v1.12.0"
+    ],
+    "presets": []
+  },
+  {
+    "id": "powertoys",
+    "name": "Microsoft PowerToys",
+    "category": "Windows tweaks/window management",
+    "winget_id": "Microsoft.PowerToys",
+    "summary": "Microsoft's essential open-source utility suite: FancyZones window snapping, Text Extractor OCR, Color Picker, and Workspaces.",
+    "license": "open source",
+    "latest_release": "2026-12-01",
+    "version": "0.102.3290",
+    "recommended": true,
+    "sources": [
+      "https://www.reddit.com/r/Windows11/comments/1exidr9/fresh_install_must_haves/",
+      "https://www.windowscentral.com/microsoft/windows-11/5-open-source-apps-everyone-should-use-on-windows-11",
+      "https://github.com/microsoft/PowerToys/releases/tag/v0.102.3290"
+    ],
+    "presets": ["developer", "developer-no-ai", "designer", "minimal"]
+  },
+  {
+    "id": "windhawk",
+    "name": "Windhawk",
+    "category": "Windows tweaks/window management",
+    "winget_id": "RamenSoftware.Windhawk",
+    "summary": "Safe, modular Windows 11 customization marketplace for tweaking the taskbar, Start menu, and File Explorer without breaking updates.",
+    "license": "free",
+    "latest_release": "2026-11-28",
+    "version": "1.7.3",
+    "recommended": true,
+    "sources": [
+      "https://www.reddit.com/r/Windows11/comments/1xw833n/it_is_with_great_pleasure_that_i_announce_the/",
+      "https://windhawk.net/",
+      "https://github.com/RamenSoftware/Windhawk/releases"
+    ],
+    "presets": ["gamer"]
+  },
+  {
+    "id": "glazewm",
+    "name": "GlazeWM",
+    "category": "Windows tweaks/window management",
+    "winget_id": "glzr-io.glazewm",
+    "summary": "Rust-based i3-inspired tiling window manager for Windows 11 with keyboard-driven workspaces and gaps.",
+    "license": "open source",
+    "latest_release": "2026-03-21",
+    "version": "3.10.1",
+    "recommended": false,
+    "sources": [
+      "https://www.reddit.com/r/rust/comments/1emhbj7/media_12k_lines_later_glazewm_the_tiling_wm_for/",
+      "https://www.reddit.com/r/desktops/comments/1lq3pjg/win11_gruvbox_rice_glazewm_zebar_wezterm_zen/",
+      "https://github.com/glzr-io/glazewm/releases/tag/v3.10.1"
+    ],
+    "presets": ["developer", "developer-no-ai"]
+  },
+  {
+    "id": "komorebi",
+    "name": "komorebi",
+    "category": "Windows tweaks/window management",
+    "winget_id": "LGUG2Z.komorebi",
+    "summary": "Scriptable tiling window manager for Windows inspired by bspwm with deep workspace and multi-monitor rules.",
+    "license": "freemium",
+    "latest_release": "2026-05-03",
+    "version": "0.1.41",
+    "recommended": false,
+    "sources": [
+      "https://www.reddit.com/r/Windows11/comments/1rg6e70/this_is_windows_btw3/",
+      "https://github.com/LGUG2Z/komorebi/releases/tag/v0.1.41"
+    ],
+    "presets": []
+  },
+  {
+    "id": "auto-dark-mode",
+    "name": "Auto Dark Mode",
+    "category": "Windows tweaks/window management",
+    "winget_id": "ArminOsaj.AutoDarkMode",
+    "summary": "Automatically switches Windows 11 light and dark themes, wallpapers, and cursors on sunrise/sunset or custom schedules.",
+    "license": "open source",
+    "latest_release": "2026-08-16",
+    "version": "11.1.1.1",
+    "recommended": false,
+    "sources": [
+      "https://www.reddit.com/r/BestGitHubRepos/comments/1ydolgk/auto_dark_mode_automatically_switches_between_the/",
+      "https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/releases"
+    ],
+    "presets": ["designer"]
+  },
+  {
+    "id": "twinkle-tray",
+    "name": "Twinkle Tray",
+    "category": "Windows tweaks/window management",
+    "winget_id": "xanderfrangos.twinkletray",
+    "summary": "Native-style system tray brightness sliders for external DDC/CI monitors with schedules and hotkeys.",
+    "license": "open source",
+    "latest_release": "2025-12-25",
+    "version": "1.17.2",
+    "recommended": false,
+    "sources": [
+      "https://www.reddit.com/r/windows/comments/1uzi3fd/twinkletray_is_massively_underrated_best_monitor/",
+      "https://github.com/xanderfrangos/twinkle-tray"
+    ],
+    "presets": ["designer"]
+  },
+  {
+    "id": "translucenttb",
+    "name": "TranslucentTB",
+    "category": "Windows tweaks/window management",
+    "winget_id": "CharlesMilette.TranslucentTB",
+    "summary": "Ultra-lightweight utility that makes the Windows taskbar clear, blurred, or acrylic per window state.",
+    "license": "open source",
+    "latest_release": "2026-11-25",
+    "version": "2026.4.0.0",
+    "recommended": false,
+    "sources": [
+      "https://www.reddit.com/r/Windows11/comments/1bgdnkg/apps_that_make_windows_11_better_and_useable/",
+      "https://github.com/TranslucentTB/TranslucentTB/releases"
+    ],
+    "presets": ["gamer"]
+  },
+  {
+    "id": "everything",
+    "name": "Everything",
+    "category": "Launchers and search",
+    "winget_id": "voidtools.Everything",
+    "summary": "Instantaneous NTFS file and folder search engine that indexes entire drives in seconds with near-zero RAM.",
+    "license": "free",
+    "latest_release": "2026-01-23",
+    "version": "1.4.1.1032",
+    "recommended": true,
+    "sources": [
+      "https://www.reddit.com/r/Windows11/comments/1exidr9/fresh_install_must_haves/",
+      "https://www.voidtools.com/Changes.txt"
+    ],
+    "presets": ["developer", "developer-no-ai", "minimal"]
+  },
+  {
+    "id": "flow-launcher",
+    "name": "Flow Launcher",
+    "category": "Launchers and search",
+    "winget_id": "Flow-Launcher.Flow-Launcher",
+    "summary": "Open-source keyboard launcher with Everything integration, web search, and a rich community plugin ecosystem.",
+    "license": "open source",
+    "latest_release": "2026-09-20",
+    "version": "2.1.4",
+    "recommended": true,
+    "sources": [
+      "https://www.reddit.com/r/Windows11/comments/1mcghzx/essential_programs_i_should_install/",
+      "https://github.com/Flow-Launcher/Flow.Launcher/releases"
+    ],
+    "presets": ["developer", "developer-no-ai"]
+  },
+  {
+    "id": "raycast",
+    "name": "Raycast",
+    "category": "Launchers and search",
+    "winget_id": "9PFXXSHC64H3",
+    "summary": "Polished command bar for Windows with instant app launching, clipboard history, window management, and extensions.",
+    "license": "freemium",
+    "latest_release": "2026-12-01",
+    "version": "Store",
+    "recommended": false,
+    "sources": [
+      "https://www.raycast.com/blog/raycast-for-windows",
+      "https://www.reddit.com/r/software/comments/1vrusjk/what_software_do_you_use_daily_in_2026/"
+    ],
+    "presets": ["designer"]
+  },
+  {
+    "id": "quicklook",
+    "name": "QuickLook",
+    "category": "Launchers and search",
+    "winget_id": "QL-Win.QuickLook",
+    "summary": "Adds macOS-style spacebar instant preview for images, PDFs, code, and archives in Windows File Explorer.",
+    "license": "open source",
+    "latest_release": "2026-11-30",
+    "version": "4.6.0",
+    "recommended": false,
+    "sources": [
+      "https://www.reddit.com/r/Windows11/comments/15lhpe1/what_are_some_appstools_to_make_the_windows/",
+      "https://github.com/QL-Win/QuickLook/releases/tag/4.6.0"
+    ],
+    "presets": ["designer"]
+  },
+  {
+    "id": "fluent-search",
+    "name": "Fluent Search",
+    "category": "Launchers and search",
+    "winget_id": "BlastApps.FluentSearch",
+    "summary": "Fast Windows 11 search bar that searches apps, files, browser tabs, in-app UI controls, and screen text.",
+    "license": "free",
+    "latest_release": "2026-11-01",
+    "version": "1.0.1.4",
+    "recommended": false,
+    "sources": [
+      "https://www.fluentsearch.net/blog",
+      "https://www.reddit.com/r/Windows11/comments/1jxjfmx/list_lets_talk_about_the_software_you_cant_live/"
+    ],
+    "presets": []
+  },
+  {
+    "id": "windows-terminal",
+    "name": "Windows Terminal",
+    "category": "Terminals",
+    "winget_id": "Microsoft.WindowsTerminal",
+    "summary": "Modern tabbed terminal from Microsoft with GPU text rendering, split panes, Quake mode, and WSL/PowerShell profiles.",
+    "license": "open source",
+    "latest_release": "2026-11-11",
+    "version": "1.25.3131.0",
+    "recommended": true,
+    "sources": [
+      "https://www.reddit.com/r/ClaudeCode/comments/1ow6jkx/recommend_a_terminal_for_windows_and_claudecode/",
+      "https://github.com/microsoft/terminal/releases/tag/v1.25.3131.0"
+    ],
+    "presets": ["developer", "developer-no-ai"]
+  },
+  {
+    "id": "powershell",
+    "name": "PowerShell 7",
+    "category": "Terminals",
+    "winget_id": "Microsoft.PowerShell",
+    "summary": "Modern cross-platform PowerShell shell with faster startup, pipeline chain operators, and active 7.x releases.",
+    "license": "open source",
+    "latest_release": "2026-12-08",
+    "version": "7.7.1.0",
+    "recommended": false,
+    "sources": [
+      "https://github.com/PowerShell/PowerShell/releases/tag/v7.7.1",
+      "https://www.reddit.com/r/sysadmin/comments/1kxh2w5/i_just_discovered_unigetui_for_windows_what_other/"
+    ],
+    "presets": ["developer", "developer-no-ai"]
+  },
+  {
+    "id": "alacritty",
+    "name": "Alacritty",
+    "category": "Terminals",
+    "winget_id": "Alacritty.Alacritty",
+    "summary": "Minimal, OpenGL GPU-accelerated terminal emulator focused on raw latency and simplicity.",
+    "license": "open source",
+    "latest_release": "2026-04-06",
+    "version": "0.17.0",
+    "recommended": false,
+    "sources": [
+      "https://www.reddit.com/r/vim/comments/1dvub38/which_terminal_to_use_for_neovim_on_windows_11/",
+      "https://github.com/alacritty/alacritty/releases/tag/v0.17.0"
+    ],
+    "presets": []
+  },
+  {
+    "id": "rio",
+    "name": "Rio",
+    "category": "Terminals",
+    "winget_id": "raphamorim.rio",
+    "summary": "Hardware-accelerated Rust terminal emulator with crisp font rendering, tabs, splits, and low input latency.",
+    "license": "open source",
+    "latest_release": "2026-11-15",
+    "version": "0.5.32",
+    "recommended": false,
+    "sources": [
+      "https://github.com/raphamorim/rio/releases/tag/v0.5.32",
+      "https://www.reddit.com/r/devtools/comments/1rm6s09/a_better_terminal_on_windows11_for_agentic_coding/"
+    ],
+    "presets": []
+  },
+  {
+    "id": "warp",
+    "name": "Warp",
+    "category": "Terminals",
+    "winget_id": "Warp.Warp",
+    "summary": "Modern block-based terminal with IDE-style command editing, workflows, and built-in AI command lookup.",
+    "license": "freemium",
+    "latest_release": "2026-11-18",
+    "version": "0.2026.11.18",
+    "recommended": false,
+    "sources": [
+      "https://www.warp.dev/windows-terminal",
+      "https://www.reddit.com/r/devtools/comments/1rm6s09/a_better_terminal_on_windows11_for_agentic_coding/"
+    ],
+    "presets": []
+  },
+  {
+    "id": "vscode",
+    "name": "Visual Studio Code",
+    "category": "Editors and AI coding tools",
+    "winget_id": "Microsoft.VisualStudioCode",
+    "summary": "Ubiquitous extensible code editor with unmatched language servers, debugging, and WSL remote workflows.",
+    "license": "free",
+    "latest_release": "2026-12-04",
+    "version": "1.149.1",
+    "recommended": true,
+    "sources": [
+      "https://www.reddit.com/r/Windows11/comments/1mcghzx/essential_programs_i_should_install/",
+      "https://code.visualstudio.com/updates/v1_146"
+    ],
+    "presets": ["developer", "developer-no-ai"]
+  },
+  {
+    "id": "zed",
+    "name": "Zed",
+    "category": "Editors and AI coding tools",
+    "winget_id": "ZedIndustries.Zed",
+    "summary": "High-performance, GPU-rendered Rust code editor that feels dramatically snappier than Electron IDEs on Windows.",
+    "license": "open source",
+    "latest_release": "2026-12-09",
+    "version": "1.32.0",
+    "recommended": true,
+    "sources": [
+      "https://www.reddit.com/r/ZedEditor/comments/1lb94at/windows_unofficial_zed_cli_built_in_go_easy_to/",
+      "https://github.com/zed-industries/zed/releases/tag/v1.32.0"
+    ],
+    "presets": ["developer", "developer-no-ai"]
+  },
+  {
+    "id": "cursor",
+    "name": "Cursor",
+    "category": "Editors and AI coding tools",
+    "winget_id": "Anysphere.Cursor",
+    "summary": "AI-first code editor with multi-file Composer edits, inline diffs, and codebase-wide context.",
+    "license": "freemium",
+    "latest_release": "2026-12-10",
+    "version": "3.34.8",
+    "recommended": false,
+    "sources": [
+      "https://www.reddit.com/r/vibecoding/comments/1lzh47k/has_anyone_figured_out_claude_code_in_cursor_for/",
+      "https://changelog.cursor.com/"
+    ],
+    "presets": []
+  },
+  {
+    "id": "antigravity-ide",
+    "name": "Antigravity IDE",
+    "category": "Editors and AI coding tools",
+    "winget_id": "Google.AntigravityIDE",
+    "summary": "Google's agent-first IDE that orchestrates autonomous coding agents across editor, terminal, and browser.",
+    "license": "free",
+    "latest_release": "2026-12-05",
+    "version": "2.10.0",
+    "recommended": false,
+    "sources": [
+      "https://antigravity.google/product/antigravity-ide/",
+      "https://antigravity.google/changelog"
+    ],
+    "presets": ["developer"]
+  },
+  {
+    "id": "claude-code",
+    "name": "Claude Code",
+    "category": "Editors and AI coding tools",
+    "winget_id": "Anthropic.ClaudeCode",
+    "summary": "Anthropic's agentic CLI coding tool running natively in Windows PowerShell/Terminal for multi-file edits and git workflows.",
+    "license": "freemium",
+    "latest_release": "2026-12-10",
+    "version": "2.1.345",
+    "recommended": false,
+    "sources": [
+      "https://www.reddit.com/r/ClaudeCode/comments/1ow6jkx/recommend_a_terminal_for_windows_and_claudecode/",
+      "https://github.com/anthropics/claude-code/blob/HEAD/CHANGELOG.md"
+    ],
+    "presets": ["developer"]
+  },
+  {
+    "id": "opencode",
+    "name": "OpenCode",
+    "category": "Editors and AI coding tools",
+    "winget_id": "Anomaly.OpenCode.Desktop",
+    "summary": "Open-source, provider-agnostic AI coding agent desktop app and CLI supporting local and cloud models.",
+    "license": "open source",
+    "latest_release": "2026-12-09",
+    "version": "2.5.1",
+    "recommended": false,
+    "sources": [
+      "https://opencode.ai/",
+      "https://github.com/anomalyco/opencode/releases/tag/v2.5.1"
+    ],
+    "presets": []
+  },
+  {
+    "id": "capy",
+    "name": "Capy",
+    "category": "Editors and AI coding tools",
+    "winget_id": "Scrapybara.Capy",
+    "summary": "Hidden gem desktop workspace for running parallel AI coding agents across native tabs with diff review.",
+    "license": "freemium",
+    "latest_release": "2026-12-14",
+    "version": "0.12.1",
+    "recommended": false,
+    "sources": [
+      "https://scrapybara.com/",
+      "https://capy.ai/changelog/0.12.1"
+    ],
+    "presets": []
+  },
+  {
+    "id": "ollama",
+    "name": "Ollama",
+    "category": "Editors and AI coding tools",
+    "winget_id": "Ollama.Ollama",
+    "summary": "Run open-weights LLMs like Qwen3-Coder, Gemma, and Llama locally on your Windows GPU with one command.",
+    "license": "open source",
+    "latest_release": "2026-12-05",
+    "version": "0.40.22",
+    "recommended": false,
+    "sources": [
+      "https://www.reddit.com/r/LocalLLaMA/comments/1roo0w5/replacing_200mo_cursor_subscription_with_local/",
+      "https://github.com/ollama/ollama/releases/tag/v0.40.22"
+    ],
+    "presets": ["developer"]
+  },
+  {
+    "id": "neovim",
+    "name": "Neovim",
+    "category": "Editors and AI coding tools",
+    "winget_id": "Neovim.Neovim",
+    "summary": "Hyper-extensible terminal text editor with built-in LSP, Lua scripting, and instant startup.",
+    "license": "open source",
+    "latest_release": "2026-12-09",
+    "version": "0.13.0",
+    "recommended": false,
+    "sources": [
+      "https://www.reddit.com/r/vim/comments/1dvub38/which_terminal_to_use_for_neovim_on_windows_11/",
+      "https://github.com/neovim/neovim/releases/tag/v0.13.0"
+    ],
+    "presets": ["developer-no-ai"]
+  },
+  {
+    "id": "zen-browser",
+    "name": "Zen Browser",
+    "category": "Browsers",
+    "winget_id": "Zen-Team.Zen-Browser",
+    "summary": "Firefox-based browser focused on calm workspaces, vertical tabs, split views, and zero telemetry clutter.",
+    "license": "open source",
+    "latest_release": "2026-12-05",
+    "version": "1.25.1b",
+    "recommended": true,
+    "sources": [
+      "https://www.reddit.com/r/zen_browser/comments/1mv14cs/zen_browser_is_now_the_perfect_browser_to_use/",
+      "https://zen-browser.app/release-notes/#1.25.1b"
+    ],
+    "presets": ["developer", "developer-no-ai", "designer", "minimal"]
+  },
+  {
+    "id": "helium",
+    "name": "Helium",
+    "category": "Browsers",
+    "winget_id": "ImputNet.Helium",
+    "summary": "Hidden gem privacy-first browser built on ungoogled-chromium with built-in adblocking and zero Google bloat.",
+    "license": "open source",
+    "latest_release": "2026-12-10",
+    "version": "0.23.1.1",
+    "recommended": true,
+    "sources": [
+      "https://github.com/imputnet/helium",
+      "https://www.reddit.com/r/browsers/comments/1tcq44j/is_there_an_alternative_to_zen_browsers/"
+    ],
+    "presets": ["gamer"]
+  },
+  {
+    "id": "brave",
+    "name": "Brave",
+    "category": "Browsers",
+    "winget_id": "Brave.Brave",
+    "summary": "Fast Chromium browser with built-in Shields ad/tracker blocking and full Chrome extension compatibility.",
+    "license": "open source",
+    "latest_release": "2026-12-08",
+    "version": "159.1.101.63",
+    "recommended": false,
+    "sources": [
+      "https://www.reddit.com/r/browsers/comments/1ukcyaf/browser_recommendation_megathread_july_2026/",
+      "https://brave.com/latest"
+    ],
+    "presets": []
+  },
+  {
+    "id": "firefox",
+    "name": "Firefox",
+    "category": "Browsers",
+    "winget_id": "Mozilla.Firefox",
+    "summary": "Independent Gecko-engine browser with strong container isolation and full Manifest v2 uBlock Origin support.",
+    "license": "open source",
+    "latest_release": "2026-12-08",
+    "version": "162.0",
+    "recommended": false,
+    "sources": [
+      "https://www.reddit.com/r/Windows11/comments/1mcghzx/essential_programs_i_should_install/",
+      "https://www.firefox.com/en-US/firefox/162.0/releasenotes/"
+    ],
+    "presets": []
+  },
+  {
+    "id": "librewolf",
+    "name": "LibreWolf",
+    "category": "Browsers",
+    "winget_id": "LibreWolf.LibreWolf",
+    "summary": "Hardened Firefox fork with telemetry stripped, uBlock Origin preinstalled, and strict privacy defaults.",
+    "license": "open source",
+    "latest_release": "2026-12-07",
+    "version": "162.0-1",
+    "recommended": false,
+    "sources": [
+      "https://www.reddit.com/r/browsers/comments/1x68lxx/soft_and_secure_alternatives_to_zen_browser/",
+      "https://codeberg.org/librewolf/bsys6/releases/tag/162.0-1"
+    ],
+    "presets": []
+  },
+  {
+    "id": "obsidian",
+    "name": "Obsidian",
+    "category": "Notes",
+    "winget_id": "Obsidian.Obsidian",
+    "summary": "Local-first Markdown knowledge base with bidirectional links, graph view, and a massive plugin ecosystem.",
+    "license": "freemium",
+    "latest_release": "2026-11-12",
+    "version": "1.15.1",
+    "recommended": true,
+    "sources": [
+      "https://www.reddit.com/r/ObsidianMD/comments/18ufbut/is_obsidian_right_for_my_usecase_coming_from/",
+      "https://obsidian.md/changelog/2026-11-12-desktop-v1.15.1/"
+    ],
+    "presets": ["developer", "developer-no-ai", "minimal"]
+  },
+  {
+    "id": "notion",
+    "name": "Notion",
+    "category": "Notes",
+    "winget_id": "Notion.Notion",
+    "summary": "Polished collaborative workspace combining docs, wikis, and relational databases.",
+    "license": "freemium",
+    "latest_release": "2026-12-14",
+    "version": "7.48.0",
+    "recommended": false,
+    "sources": [
+      "https://www.reddit.com/r/PKMS/comments/1e6d76o/deciding_whether_or_not_to_switch_to_anytype_from/",
+      "https://www.notion.com/desktop"
+    ],
+    "presets": ["designer"]
+  },
+  {
+    "id": "anytype",
+    "name": "Anytype",
+    "category": "Notes",
+    "winget_id": "AnyAssociation.Anytype",
+    "summary": "Local-first, end-to-end encrypted object database and Notion alternative with peer-to-peer sync.",
+    "license": "freemium",
+    "latest_release": "2026-11-03",
+    "version": "0.57.7",
+    "recommended": false,
+    "sources": [
+      "https://www.reddit.com/r/Anytype/comments/1rdbjjy/for_those_who_switched_tools_in_the_last_6_months/",
+      "https://www.reddit.com/r/PKMS/comments/1e6d76o/deciding_whether_or_not_to_switch_to_anytype_from/"
+    ],
+    "presets": []
+  },
+  {
+    "id": "joplin",
+    "name": "Joplin",
+    "category": "Notes",
+    "winget_id": "Joplin.Joplin",
+    "summary": "Open-source Markdown note-taking app with end-to-end encryption and self-hostable sync targets.",
+    "license": "open source",
+    "latest_release": "2026-11-19",
+    "version": "3.7.24",
+    "recommended": false,
+    "sources": [
+      "https://www.reddit.com/r/selfhosted/comments/1kjg6qy/whats_the_best_selfhosted_second_brain/",
+      "https://github.com/laurent22/joplin/releases/tag/v3.7.24"
+    ],
+    "presets": []
+  },
+  {
+    "id": "nanazip",
+    "name": "NanaZip",
+    "category": "Utilities (archive, screenshot, volume, clipboard)",
+    "winget_id": "M2Team.NanaZip",
+    "summary": "Modern open-source 7-Zip fork tailored for Windows 11 with native Mica UI and modern right-click menu support.",
+    "license": "open source",
+    "latest_release": "2026-10-26",
+    "version": "7.0.1882.0",
+    "recommended": true,
+    "sources": [
+      "https://www.reddit.com/r/Windows11/comments/1exidr9/fresh_install_must_haves/",
+      "https://github.com/M2Team/NanaZip/releases/tag/7.0.1882.0"
+    ],
+    "presets": ["developer", "developer-no-ai", "minimal", "gamer"]
+  },
+  {
+    "id": "sharex",
+    "name": "ShareX",
+    "category": "Utilities (archive, screenshot, volume, clipboard)",
+    "winget_id": "ShareX.ShareX",
+    "summary": "Powerhouse open-source screenshot, screen recording, annotation, scrolling capture, and workflow automation tool.",
+    "license": "open source",
+    "latest_release": "2026-11-26",
+    "version": "22.5.0",
+    "recommended": true,
+    "sources": [
+      "https://www.windowscentral.com/software-apps/this-app-has-outclassed-snipping-tool-for-almost-20-years-and-it-just-received-its-biggest-update-ever",
+      "https://github.com/ShareX/ShareX/releases/tag/v22.5.0"
+    ],
+    "presets": ["designer", "gamer"]
+  },
+  {
+    "id": "flameshot",
+    "name": "Flameshot",
+    "category": "Utilities (archive, screenshot, volume, clipboard)",
+    "winget_id": "Flameshot.Flameshot",
+    "summary": "Fast, clean open-source screenshot tool for instant blur, arrows, and pinning captures on top of windows.",
+    "license": "open source",
+    "latest_release": "2026-11-07",
+    "version": "15.0.0",
+    "recommended": false,
+    "sources": [
+      "https://www.reddit.com/r/windows/comments/qpculm/flameshot_powerful_yet_simple_to_use_screenshot/",
+      "https://github.com/flameshot-org/flameshot/releases/tag/v15.0.0"
+    ],
+    "presets": []
+  },
+  {
+    "id": "copyq",
+    "name": "CopyQ",
+    "category": "Utilities (archive, screenshot, volume, clipboard)",
+    "winget_id": "hluk.CopyQ",
+    "summary": "Actively maintained open-source clipboard manager with searchable history, tabs, scripting, and image support.",
+    "license": "open source",
+    "latest_release": "2026-10-06",
+    "version": "17.0.0",
+    "recommended": false,
+    "sources": [
+      "https://github.com/hluk/CopyQ/releases/tag/v17.0.0",
+      "https://www.reddit.com/r/Windows11/comments/1jxjfmx/list_lets_talk_about_the_software_you_cant_live/"
+    ],
+    "presets": []
+  },
+  {
+    "id": "wiztree",
+    "name": "WizTree",
+    "category": "Utilities (archive, screenshot, volume, clipboard)",
+    "winget_id": "AntibodySoftware.WizTree",
+    "summary": "Reads the NTFS Master File Table directly to visualize entire multi-terabyte drives in seconds.",
+    "license": "free",
+    "latest_release": "2026-11-17",
+    "version": "4.34",
+    "recommended": true,
+    "sources": [
+      "https://www.reddit.com/r/Windows11/comments/1gcn1pm/any_modern_alternative_to_windirstat/",
+      "https://www.reddit.com/r/Windows11/comments/1p46yhu/can_anyone_recommend_software_to_analyze_storage/",
+      "https://diskanalyzer.com/whats-new"
+    ],
+    "presets": []
+  },
+  {
+    "id": "localsend",
+    "name": "LocalSend",
+    "category": "Utilities (archive, screenshot, volume, clipboard)",
+    "winget_id": "LocalSend.LocalSend",
+    "summary": "Open-source cross-platform AirDrop over local Wi-Fi for sending files between Windows, Mac, iOS, and Android.",
+    "license": "open source",
+    "latest_release": "2026-12-11",
+    "version": "1.19.1",
+    "recommended": true,
+    "sources": [
+      "https://www.reddit.com/r/selfhosted/comments/1lr6pnx/whats_the_one_selfhosted_app_that_truly_blew_you/",
+      "https://github.com/localsend/localsend/releases/tag/v1.19.1"
+    ],
+    "presets": ["designer"]
+  },
+  {
+    "id": "bcuninstaller",
+    "name": "Bulk Crap Uninstaller",
+    "category": "Utilities (archive, screenshot, volume, clipboard)",
+    "winget_id": "Klocman.BulkCrapUninstaller",
+    "summary": "Open-source batch app uninstaller that cleanly removes leftover registry keys, Store apps, and orphan files.",
+    "license": "open source",
+    "latest_release": "2026-09-07",
+    "version": "6.3.0.0",
+    "recommended": false,
+    "sources": [
+      "https://www.reddit.com/r/Windows11/comments/1exbe1g/whats_the_best_uninstaller_for_windows/",
+      "https://www.bcuninstaller.com/"
+    ],
+    "presets": []
+  },
+  {
+    "id": "mpv",
+    "name": "mpv",
+    "category": "Media and games",
+    "winget_id": "shinchiro.mpv",
+    "summary": "Minimalist, hardware-accelerated video player that handles high-bitrate 4K/HDR playback without UI bloat.",
+    "license": "open source",
+    "latest_release": "2026-11-06",
+    "version": "0.42.0",
+    "recommended": true,
+    "sources": [
+      "https://www.reddit.com/r/VLC/comments/1mxwn0o/best_video_player_2025_for_windows_11_smoother/",
+      "https://github.com/0GMou/mpv2winget/releases/tag/v0.42.0"
+    ],
+    "presets": ["minimal", "gamer"]
+  },
+  {
+    "id": "vlc",
+    "name": "VLC Media Player",
+    "category": "Media and games",
+    "winget_id": "VideoLAN.VLC",
+    "summary": "Classic plug-and-play open-source media player that plays virtually every audio and video codec out of the box.",
+    "license": "open source",
+    "latest_release": "2026-09-21",
+    "version": "3.0.24",
+    "recommended": false,
+    "sources": [
+      "https://www.reddit.com/r/software/comments/1mggky8/best_media_player_for_windows_1011/",
+      "https://www.videolan.org/vlc/"
+    ],
+    "presets": []
+  },
+  {
+    "id": "stremio",
+    "name": "Stremio",
+    "category": "Media and games",
+    "winget_id": "Stremio.Stremio",
+    "summary": "Modern media center that organizes films, series, and add-on streams in one clean desktop interface.",
+    "license": "open source",
+    "latest_release": "2026-03-05",
+    "version": "4.4.181",
+    "recommended": false,
+    "sources": [
+      "https://www.reddit.com/r/Stremio/comments/wi1895/how_can_i_play_with_mpv_instead_of_vlc_on_windows/",
+      "https://www.stremio.com/"
+    ],
+    "presets": []
+  },
+  {
+    "id": "obs-studio",
+    "name": "OBS Studio",
+    "category": "Media and games",
+    "winget_id": "OBSProject.OBSStudio",
+    "summary": "Gold-standard open-source screen recorder and live streamer with NVENC/AMF/AV1 hardware encoding.",
+    "license": "open source",
+    "latest_release": "2026-11-22",
+    "version": "33.0.3",
+    "recommended": false,
+    "sources": [
+      "https://www.reddit.com/r/pcgaming/comments/z89nq4/is_obs_still_the_best_screen_recorder_and/",
+      "https://github.com/obsproject/obs-studio/releases/tag/33.0.3"
+    ],
+    "presets": ["gamer"]
+  },
+  {
+    "id": "playnite",
+    "name": "Playnite",
+    "category": "Media and games",
+    "winget_id": "Playnite.Playnite",
+    "summary": "Open-source game library manager unifying Steam, Epic, GOG, Xbox, and emulators with Fullscreen TV mode.",
+    "license": "open source",
+    "latest_release": "2026-12-09",
+    "version": "10.67",
+    "recommended": true,
+    "sources": [
+      "https://www.reddit.com/r/pcgaming/comments/1q6yat3/dont_sleep_on_playnite_the_best_imo_frontend_for/",
+      "https://github.com/JosefNemec/Playnite/releases/tag/10.67"
+    ],
+    "presets": ["gamer"]
+  },
+  {
+    "id": "heroic-games-launcher",
+    "name": "Heroic Games Launcher",
+    "category": "Media and games",
+    "winget_id": "HeroicGamesLauncher.HeroicGamesLauncher",
+    "summary": "Lightweight open-source launcher for Epic Games, GOG, and Amazon Games without heavy storefront bloat.",
+    "license": "open source",
+    "latest_release": "2026-10-15",
+    "version": "2.22.4",
+    "recommended": false,
+    "sources": [
+      "https://www.reddit.com/r/HeroicGamesLauncher/",
+      "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/releases"
+    ],
+    "presets": ["gamer"]
+  },
+  {
+    "id": "figma",
+    "name": "Figma",
+    "category": "Media and games",
+    "winget_id": "Figma.Figma",
+    "summary": "Collaborative interface design and prototyping desktop app with native Windows font support.",
+    "license": "freemium",
+    "latest_release": "2026-12-09",
+    "version": "126.13.5",
+    "recommended": false,
+    "sources": [
+      "https://www.reddit.com/r/Windows11/comments/18mwx36/how_to_remove_this_annoying_figma_desktop_option/",
+      "https://www.figma.com/downloads/"
+    ],
+    "presets": ["designer"]
+  },
+  {
+    "id": "blender",
+    "name": "Blender",
+    "category": "Media and games",
+    "winget_id": "BlenderFoundation.Blender",
+    "summary": "Industry-grade open-source 3D modeling, animation, Cycles rendering, and compositing suite.",
+    "license": "open source",
+    "latest_release": "2026-12-08",
+    "version": "5.3.1",
+    "recommended": false,
+    "sources": [
+      "https://www.reddit.com/r/Windows11/comments/1ml6eha/blender_is_native_on_windows_11_on_arm/",
+      "https://www.blender.org/"
+    ],
+    "presets": ["designer"]
+  },
+  {
+    "id": "keepassxc",
+    "name": "KeePassXC",
+    "category": "Security/privacy",
+    "winget_id": "KeePassXCTeam.KeePassXC",
+    "summary": "Offline, open-source encrypted password database (.kdbx) with Windows Hello unlock and SSH agent support.",
+    "license": "open source",
+    "latest_release": "2026-10-21",
+    "version": "2.8.0",
+    "recommended": true,
+    "sources": [
+      "https://www.reddit.com/r/sysadmin/comments/rgvr7e/how_do_you_manage_logins_ssh_etc/",
+      "https://github.com/keepassxreboot/keepassxc/releases/tag/2.8.0"
+    ],
+    "presets": ["developer-no-ai"]
+  },
+  {
+    "id": "proton-pass",
+    "name": "Proton Pass",
+    "category": "Security/privacy",
+    "winget_id": "Proton.ProtonPass",
+    "summary": "Open-source, end-to-end encrypted password manager with built-in SimpleLogin hide-my-email aliases.",
+    "license": "freemium",
+    "latest_release": "2026-12-01",
+    "version": "1.45.0",
+    "recommended": false,
+    "sources": [
+      "https://www.reddit.com/r/PasswordManagers/comments/1s1gb4r/ive_been_using_proton_pass_and_proton_vpn_but/",
+      "https://proton.me/pass"
+    ],
+    "presets": ["designer"]
+  },
+  {
+    "id": "mullvad-vpn",
+    "name": "Mullvad VPN",
+    "category": "Security/privacy",
+    "winget_id": "MullvadVPN.MullvadVPN",
+    "summary": "Privacy-maximalist WireGuard VPN requiring no email or personal details with flat pricing and open-source clients.",
+    "license": "paid",
+    "latest_release": "2026-11-25",
+    "version": "2026.6",
+    "recommended": true,
+    "sources": [
+      "https://www.reddit.com/r/mullvadvpn/comments/1m0fpph/mullvadvpn_vs_protonvpn/",
+      "https://github.com/mullvad/mullvadvpn-app/releases/tag/2026.6"
+    ],
+    "presets": ["gamer"]
+  },
+  {
+    "id": "tailscale",
+    "name": "Tailscale",
+    "category": "Security/privacy",
+    "winget_id": "Tailscale.Tailscale",
+    "summary": "Zero-config WireGuard mesh VPN that securely links your Windows PCs, servers, and mobile devices without port forwarding.",
+    "license": "freemium",
+    "latest_release": "2026-12-03",
+    "version": "1.106.4",
+    "recommended": true,
+    "sources": [
+      "https://www.reddit.com/r/sysadmin/comments/1h8lqd4/does_anyone_use_tailscale_in_an_enterprise/",
+      "https://tailscale.com/changelog/#2026-12-03-client"
+    ],
+    "presets": ["developer", "developer-no-ai"]
+  },
+  {
+    "id": "portmaster",
+    "name": "Portmaster",
+    "category": "Security/privacy",
+    "winget_id": "Safing.Portmaster",
+    "summary": "Hidden gem open-source application firewall showing every outbound connection and blocking Windows/app telemetry.",
+    "license": "open source",
+    "latest_release": "2026-11-11",
+    "version": "2.2.9",
+    "recommended": false,
+    "sources": [
+      "https://safing.io/",
+      "https://github.com/safing/portmaster/releases/tag/v2.2.9"
+    ],
+    "presets": []
+  },
+  {
+    "id": "cryptomator",
+    "name": "Cryptomator",
+    "category": "Security/privacy",
+    "winget_id": "Cryptomator.Cryptomator",
+    "summary": "Client-side zero-knowledge encryption for OneDrive, Google Drive, and Dropbox folders with virtual drive mounting.",
+    "license": "open source",
+    "latest_release": "2026-11-18",
+    "version": "1.19.7",
+    "recommended": false,
+    "sources": [
+      "https://www.reddit.com/r/Cryptomator/new/",
+      "https://github.com/cryptomator/cryptomator/releases/tag/1.19.7"
+    ],
+    "presets": []
+  }
+]
