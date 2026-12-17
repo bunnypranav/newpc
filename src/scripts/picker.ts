@@ -111,10 +111,13 @@ function render(changed?: { id: string; added: boolean }) {
 
   for (const b of $$('[data-preset]')) b.setAttribute('aria-pressed', String(b.dataset.preset === activePreset && matchesPreset(activePreset!)))
 
+  // Sidebar shows the category's real total; when some are picked, "picked/total".
   for (const el of $$('[data-cat-count]')) {
     const n = list.filter((a) => a.category === el.dataset.catCount).length
-    el.textContent = String(n)
+    const total = el.dataset.total!
+    el.textContent = n > 0 ? `${n}/${total}` : total
     el.classList.toggle('is-on', n > 0)
+    el.title = n > 0 ? `${n} of ${total} selected` : `${total} apps`
   }
 
   animateNumber($('[data-stat="selected"]'), list.length)

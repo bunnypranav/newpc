@@ -54,7 +54,7 @@ const presetJson = JSON.stringify({ ids: PRESETS.map((p) => p.id), default: DEFA
               <li>
                 <a class="side-item" href={`#${c.slug}`} data-jump={c.slug}>
                   {c.label}
-                  <span class="side-item__count" data-cat-count={c.name}>0</span>
+                  <span class="side-item__count" data-cat-count={c.name} data-total={c.apps.length} title={`${c.apps.length} apps`}>{c.apps.length}</span>
                 </a>
               </li>
             ))

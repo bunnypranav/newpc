@@ -11,3 +11,6 @@ Thumbs.db
 .vercel/
 .vercel
 .env*
+
+# Local reference images (not ours to redistribute)
+docs/reference/

@@ -15,7 +15,7 @@
   --card-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
   --shadow: 0 40px 100px -30px rgba(30, 50, 90, 0.35), 0 0 0 1px rgba(16, 24, 40, 0.05);
   --dock-bg: rgba(255, 255, 255, 0.78);
-  --wallpaper: url('/bg-light.jpg');
+  --wallpaper: url('/backgrounds/light.jpg');
   --wall-color: #9cc3ea;
   --wall-dim: 0;
   --radius: 14px;
@@ -41,7 +41,7 @@
   --card-shadow: none;
   --shadow: 0 40px 100px -30px rgba(0, 0, 0, 0.9), 0 0 0 1px rgba(255, 255, 255, 0.07);
   --dock-bg: rgba(17, 17, 17, 0.82);
-  --wallpaper: url('/bg-dark.jpg');
+  --wallpaper: url('/backgrounds/dark.jpg');
   --wall-color: #0b1c3d;
   --wall-dim: 0.45;
   color-scheme: dark;
