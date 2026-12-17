@@ -14,7 +14,11 @@
       "https://www.windowscentral.com/microsoft/windows-11/top-10-open-source-windows11-apps-recommended-by-reddit",
       "https://github.com/Devolutions/UniGetUI/releases/tag/v2027.1.0"
     ],
-    "presets": ["developer", "developer-no-ai"]
+    "presets": [
+      "developer",
+      "developer-no-ai"
+    ],
+    "download": "https://devolutions.net/unigetui/"
   },
   {
     "id": "chocolatey",
@@ -30,7 +34,8 @@
       "https://www.reddit.com/r/sysadmin/comments/1kxh2w5/i_just_discovered_unigetui_for_windows_what_other/",
       "https://github.com/chocolatey/choco/releases/tag/2.8.0"
     ],
-    "presets": []
+    "presets": [],
+    "download": "https://github.com/chocolatey/choco"
   },
   {
     "id": "topgrade",
@@ -46,7 +51,8 @@
       "https://www.reddit.com/r/Windows11/comments/1jxjfmx/list_lets_talk_about_the_software_you_cant_live/",
       "https://github.com/topgrade-rs/topgrade/releases/tag/v18.0.0"
     ],
-    "presets": []
+    "presets": [],
+    "download": "https://github.com/topgrade-rs/topgrade"
   },
   {
     "id": "rscoop",
@@ -62,7 +68,8 @@
       "https://github.com/AmarBego/Rscoop",
       "https://github.com/AmarBego/Rscoop/releases/tag/v1.12.0"
     ],
-    "presets": []
+    "presets": [],
+    "download": "https://github.com/AmarBego/Rscoop"
   },
   {
     "id": "powertoys",
@@ -79,7 +86,13 @@
       "https://www.windowscentral.com/microsoft/windows-11/5-open-source-apps-everyone-should-use-on-windows-11",
       "https://github.com/microsoft/PowerToys/releases/tag/v0.102.3290"
     ],
-    "presets": ["developer", "developer-no-ai", "designer", "minimal"]
+    "presets": [
+      "developer",
+      "developer-no-ai",
+      "designer",
+      "minimal"
+    ],
+    "download": "https://github.com/microsoft/PowerToys"
   },
   {
     "id": "windhawk",
@@ -96,7 +109,10 @@
       "https://windhawk.net/",
       "https://github.com/RamenSoftware/Windhawk/releases"
     ],
-    "presets": ["gamer"]
+    "presets": [
+      "gamer"
+    ],
+    "download": "https://windhawk.net/"
   },
   {
     "id": "glazewm",
@@ -113,7 +129,11 @@
       "https://www.reddit.com/r/desktops/comments/1lq3pjg/win11_gruvbox_rice_glazewm_zebar_wezterm_zen/",
       "https://github.com/glzr-io/glazewm/releases/tag/v3.10.1"
     ],
-    "presets": ["developer", "developer-no-ai"]
+    "presets": [
+      "developer",
+      "developer-no-ai"
+    ],
+    "download": "https://github.com/glzr-io/glazewm"
   },
   {
     "id": "komorebi",
@@ -129,7 +149,8 @@
       "https://www.reddit.com/r/Windows11/comments/1rg6e70/this_is_windows_btw3/",
       "https://github.com/LGUG2Z/komorebi/releases/tag/v0.1.41"
     ],
-    "presets": []
+    "presets": [],
+    "download": "https://github.com/LGUG2Z/komorebi"
   },
   {
     "id": "auto-dark-mode",
@@ -145,7 +166,10 @@
       "https://www.reddit.com/r/BestGitHubRepos/comments/1ydolgk/auto_dark_mode_automatically_switches_between_the/",
       "https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/releases"
     ],
-    "presets": ["designer"]
+    "presets": [
+      "designer"
+    ],
+    "download": "https://github.com/AutoDarkMode/Windows-Auto-Night-Mode"
   },
   {
     "id": "twinkle-tray",
@@ -161,7 +185,10 @@
       "https://www.reddit.com/r/windows/comments/1uzi3fd/twinkletray_is_massively_underrated_best_monitor/",
       "https://github.com/xanderfrangos/twinkle-tray"
     ],
-    "presets": ["designer"]
+    "presets": [
+      "designer"
+    ],
+    "download": "https://github.com/xanderfrangos/twinkle-tray"
   },
   {
     "id": "translucenttb",
@@ -177,7 +204,10 @@
       "https://www.reddit.com/r/Windows11/comments/1bgdnkg/apps_that_make_windows_11_better_and_useable/",
       "https://github.com/TranslucentTB/TranslucentTB/releases"
     ],
-    "presets": ["gamer"]
+    "presets": [
+      "gamer"
+    ],
+    "download": "https://github.com/TranslucentTB/TranslucentTB"
   },
   {
     "id": "everything",
@@ -193,7 +223,12 @@
       "https://www.reddit.com/r/Windows11/comments/1exidr9/fresh_install_must_haves/",
       "https://www.voidtools.com/Changes.txt"
     ],
-    "presets": ["developer", "developer-no-ai", "minimal"]
+    "presets": [
+      "developer",
+      "developer-no-ai",
+      "minimal"
+    ],
+    "download": "https://www.voidtools.com/"
   },
   {
     "id": "flow-launcher",
@@ -209,7 +244,11 @@
       "https://www.reddit.com/r/Windows11/comments/1mcghzx/essential_programs_i_should_install/",
       "https://github.com/Flow-Launcher/Flow.Launcher/releases"
     ],
-    "presets": ["developer", "developer-no-ai"]
+    "presets": [
+      "developer",
+      "developer-no-ai"
+    ],
+    "download": "https://github.com/Flow-Launcher/Flow.Launcher"
   },
   {
     "id": "raycast",
@@ -225,7 +264,10 @@
       "https://www.raycast.com/blog/raycast-for-windows",
       "https://www.reddit.com/r/software/comments/1vrusjk/what_software_do_you_use_daily_in_2026/"
     ],
-    "presets": ["designer"]
+    "presets": [
+      "designer"
+    ],
+    "download": "https://www.raycast.com/windows"
   },
   {
     "id": "quicklook",
@@ -241,7 +283,10 @@
       "https://www.reddit.com/r/Windows11/comments/15lhpe1/what_are_some_appstools_to_make_the_windows/",
       "https://github.com/QL-Win/QuickLook/releases/tag/4.6.0"
     ],
-    "presets": ["designer"]
+    "presets": [
+      "designer"
+    ],
+    "download": "https://github.com/QL-Win/QuickLook"
   },
   {
     "id": "fluent-search",
@@ -257,7 +302,8 @@
       "https://www.fluentsearch.net/blog",
       "https://www.reddit.com/r/Windows11/comments/1jxjfmx/list_lets_talk_about_the_software_you_cant_live/"
     ],
-    "presets": []
+    "presets": [],
+    "download": "https://fluentsearch.net"
   },
   {
     "id": "windows-terminal",
@@ -273,7 +319,11 @@
       "https://www.reddit.com/r/ClaudeCode/comments/1ow6jkx/recommend_a_terminal_for_windows_and_claudecode/",
       "https://github.com/microsoft/terminal/releases/tag/v1.25.3131.0"
     ],
-    "presets": ["developer", "developer-no-ai"]
+    "presets": [
+      "developer",
+      "developer-no-ai"
+    ],
+    "download": "https://docs.microsoft.com/windows/terminal"
   },
   {
     "id": "powershell",
@@ -289,7 +339,11 @@
       "https://github.com/PowerShell/PowerShell/releases/tag/v7.7.1",
       "https://www.reddit.com/r/sysadmin/comments/1kxh2w5/i_just_discovered_unigetui_for_windows_what_other/"
     ],
-    "presets": ["developer", "developer-no-ai"]
+    "presets": [
+      "developer",
+      "developer-no-ai"
+    ],
+    "download": "https://microsoft.com/PowerShell"
   },
   {
     "id": "alacritty",
@@ -305,7 +359,8 @@
       "https://www.reddit.com/r/vim/comments/1dvub38/which_terminal_to_use_for_neovim_on_windows_11/",
       "https://github.com/alacritty/alacritty/releases/tag/v0.17.0"
     ],
-    "presets": []
+    "presets": [],
+    "download": "https://github.com/alacritty/alacritty"
   },
   {
     "id": "rio",
@@ -321,7 +376,8 @@
       "https://github.com/raphamorim/rio/releases/tag/v0.5.32",
       "https://www.reddit.com/r/devtools/comments/1rm6s09/a_better_terminal_on_windows11_for_agentic_coding/"
     ],
-    "presets": []
+    "presets": [],
+    "download": "https://github.com/raphamorim/rio"
   },
   {
     "id": "warp",
@@ -337,7 +393,8 @@
       "https://www.warp.dev/windows-terminal",
       "https://www.reddit.com/r/devtools/comments/1rm6s09/a_better_terminal_on_windows11_for_agentic_coding/"
     ],
-    "presets": []
+    "presets": [],
+    "download": "https://www.warp.dev/windows-terminal"
   },
   {
     "id": "vscode",
@@ -353,7 +410,11 @@
       "https://www.reddit.com/r/Windows11/comments/1mcghzx/essential_programs_i_should_install/",
       "https://code.visualstudio.com/updates/v1_146"
     ],
-    "presets": ["developer", "developer-no-ai"]
+    "presets": [
+      "developer",
+      "developer-no-ai"
+    ],
+    "download": "https://code.visualstudio.com/"
   },
   {
     "id": "zed",
@@ -369,7 +430,11 @@
       "https://www.reddit.com/r/ZedEditor/comments/1lb94at/windows_unofficial_zed_cli_built_in_go_easy_to/",
       "https://github.com/zed-industries/zed/releases/tag/v1.32.0"
     ],
-    "presets": ["developer", "developer-no-ai"]
+    "presets": [
+      "developer",
+      "developer-no-ai"
+    ],
+    "download": "https://zed.dev/windows"
   },
   {
     "id": "cursor",
@@ -385,7 +450,8 @@
       "https://www.reddit.com/r/vibecoding/comments/1lzh47k/has_anyone_figured_out_claude_code_in_cursor_for/",
       "https://changelog.cursor.com/"
     ],
-    "presets": []
+    "presets": [],
+    "download": "https://www.cursor.com/"
   },
   {
     "id": "antigravity-ide",
@@ -401,7 +467,10 @@
       "https://antigravity.google/product/antigravity-ide/",
       "https://antigravity.google/changelog"
     ],
-    "presets": ["developer"]
+    "presets": [
+      "developer"
+    ],
+    "download": "https://antigravity.google/product/antigravity-ide/"
   },
   {
     "id": "claude-code",
@@ -417,7 +486,10 @@
       "https://www.reddit.com/r/ClaudeCode/comments/1ow6jkx/recommend_a_terminal_for_windows_and_claudecode/",
       "https://github.com/anthropics/claude-code/blob/HEAD/CHANGELOG.md"
     ],
-    "presets": ["developer"]
+    "presets": [
+      "developer"
+    ],
+    "download": "https://claude.com/product/claude-code"
   },
   {
     "id": "opencode",
@@ -433,7 +505,8 @@
       "https://opencode.ai/",
       "https://github.com/anomalyco/opencode/releases/tag/v2.5.1"
     ],
-    "presets": []
+    "presets": [],
+    "download": "https://opencode.ai/"
   },
   {
     "id": "capy",
@@ -449,7 +522,8 @@
       "https://scrapybara.com/",
       "https://capy.ai/changelog/0.12.1"
     ],
-    "presets": []
+    "presets": [],
+    "download": "https://capy.ai/"
   },
   {
     "id": "ollama",
@@ -465,7 +539,10 @@
       "https://www.reddit.com/r/LocalLLaMA/comments/1roo0w5/replacing_200mo_cursor_subscription_with_local/",
       "https://github.com/ollama/ollama/releases/tag/v0.40.22"
     ],
-    "presets": ["developer"]
+    "presets": [
+      "developer"
+    ],
+    "download": "https://ollama.com/"
   },
   {
     "id": "neovim",
@@ -481,7 +558,10 @@
       "https://www.reddit.com/r/vim/comments/1dvub38/which_terminal_to_use_for_neovim_on_windows_11/",
       "https://github.com/neovim/neovim/releases/tag/v0.13.0"
     ],
-    "presets": ["developer-no-ai"]
+    "presets": [
+      "developer-no-ai"
+    ],
+    "download": "https://neovim.io/"
   },
   {
     "id": "zen-browser",
@@ -497,7 +577,13 @@
       "https://www.reddit.com/r/zen_browser/comments/1mv14cs/zen_browser_is_now_the_perfect_browser_to_use/",
       "https://zen-browser.app/release-notes/#1.25.1b"
     ],
-    "presets": ["developer", "developer-no-ai", "designer", "minimal"]
+    "presets": [
+      "developer",
+      "developer-no-ai",
+      "designer",
+      "minimal"
+    ],
+    "download": "https://zen-browser.app/"
   },
   {
     "id": "helium",
@@ -513,7 +599,10 @@
       "https://github.com/imputnet/helium",
       "https://www.reddit.com/r/browsers/comments/1tcq44j/is_there_an_alternative_to_zen_browsers/"
     ],
-    "presets": ["gamer"]
+    "presets": [
+      "gamer"
+    ],
+    "download": "https://helium.computer/"
   },
   {
     "id": "brave",
@@ -529,7 +618,8 @@
       "https://www.reddit.com/r/browsers/comments/1ukcyaf/browser_recommendation_megathread_july_2026/",
       "https://brave.com/latest"
     ],
-    "presets": []
+    "presets": [],
+    "download": "https://brave.com/download"
   },
   {
     "id": "firefox",
@@ -545,7 +635,8 @@
       "https://www.reddit.com/r/Windows11/comments/1mcghzx/essential_programs_i_should_install/",
       "https://www.firefox.com/en-US/firefox/162.0/releasenotes/"
     ],
-    "presets": []
+    "presets": [],
+    "download": "https://www.mozilla.org/firefox/"
   },
   {
     "id": "librewolf",
@@ -561,7 +652,8 @@
       "https://www.reddit.com/r/browsers/comments/1x68lxx/soft_and_secure_alternatives_to_zen_browser/",
       "https://codeberg.org/librewolf/bsys6/releases/tag/162.0-1"
     ],
-    "presets": []
+    "presets": [],
+    "download": "https://librewolf.net/"
   },
   {
     "id": "obsidian",
@@ -577,7 +669,12 @@
       "https://www.reddit.com/r/ObsidianMD/comments/18ufbut/is_obsidian_right_for_my_usecase_coming_from/",
       "https://obsidian.md/changelog/2026-11-12-desktop-v1.15.1/"
     ],
-    "presets": ["developer", "developer-no-ai", "minimal"]
+    "presets": [
+      "developer",
+      "developer-no-ai",
+      "minimal"
+    ],
+    "download": "https://obsidian.md/"
   },
   {
     "id": "notion",
@@ -593,7 +690,10 @@
       "https://www.reddit.com/r/PKMS/comments/1e6d76o/deciding_whether_or_not_to_switch_to_anytype_from/",
       "https://www.notion.com/desktop"
     ],
-    "presets": ["designer"]
+    "presets": [
+      "designer"
+    ],
+    "download": "https://www.notion.com/desktop"
   },
   {
     "id": "anytype",
@@ -609,7 +709,8 @@
       "https://www.reddit.com/r/Anytype/comments/1rdbjjy/for_those_who_switched_tools_in_the_last_6_months/",
       "https://www.reddit.com/r/PKMS/comments/1e6d76o/deciding_whether_or_not_to_switch_to_anytype_from/"
     ],
-    "presets": []
+    "presets": [],
+    "download": "https://download.anytype.io/"
   },
   {
     "id": "joplin",
@@ -625,7 +726,8 @@
       "https://www.reddit.com/r/selfhosted/comments/1kjg6qy/whats_the_best_selfhosted_second_brain/",
       "https://github.com/laurent22/joplin/releases/tag/v3.7.24"
     ],
-    "presets": []
+    "presets": [],
+    "download": "https://joplinapp.org/"
   },
   {
     "id": "nanazip",
@@ -641,7 +743,13 @@
       "https://www.reddit.com/r/Windows11/comments/1exidr9/fresh_install_must_haves/",
       "https://github.com/M2Team/NanaZip/releases/tag/7.0.1882.0"
     ],
-    "presets": ["developer", "developer-no-ai", "minimal", "gamer"]
+    "presets": [
+      "developer",
+      "developer-no-ai",
+      "minimal",
+      "gamer"
+    ],
+    "download": "https://github.com/M2Team/NanaZip"
   },
   {
     "id": "sharex",
@@ -657,7 +765,11 @@
       "https://www.windowscentral.com/software-apps/this-app-has-outclassed-snipping-tool-for-almost-20-years-and-it-just-received-its-biggest-update-ever",
       "https://github.com/ShareX/ShareX/releases/tag/v22.5.0"
     ],
-    "presets": ["designer", "gamer"]
+    "presets": [
+      "designer",
+      "gamer"
+    ],
+    "download": "https://getsharex.com/"
   },
   {
     "id": "flameshot",
@@ -673,7 +785,8 @@
       "https://www.reddit.com/r/windows/comments/qpculm/flameshot_powerful_yet_simple_to_use_screenshot/",
       "https://github.com/flameshot-org/flameshot/releases/tag/v15.0.0"
     ],
-    "presets": []
+    "presets": [],
+    "download": "https://flameshot.org/"
   },
   {
     "id": "copyq",
@@ -689,7 +802,8 @@
       "https://github.com/hluk/CopyQ/releases/tag/v17.0.0",
       "https://www.reddit.com/r/Windows11/comments/1jxjfmx/list_lets_talk_about_the_software_you_cant_live/"
     ],
-    "presets": []
+    "presets": [],
+    "download": "https://github.com/hluk/CopyQ"
   },
   {
     "id": "wiztree",
@@ -706,7 +820,8 @@
       "https://www.reddit.com/r/Windows11/comments/1p46yhu/can_anyone_recommend_software_to_analyze_storage/",
       "https://diskanalyzer.com/whats-new"
     ],
-    "presets": []
+    "presets": [],
+    "download": "https://diskanalyzer.com/"
   },
   {
     "id": "localsend",
@@ -722,7 +837,10 @@
       "https://www.reddit.com/r/selfhosted/comments/1lr6pnx/whats_the_one_selfhosted_app_that_truly_blew_you/",
       "https://github.com/localsend/localsend/releases/tag/v1.19.1"
     ],
-    "presets": ["designer"]
+    "presets": [
+      "designer"
+    ],
+    "download": "https://localsend.org/"
   },
   {
     "id": "bcuninstaller",
@@ -738,7 +856,8 @@
       "https://www.reddit.com/r/Windows11/comments/1exbe1g/whats_the_best_uninstaller_for_windows/",
       "https://www.bcuninstaller.com/"
     ],
-    "presets": []
+    "presets": [],
+    "download": "https://www.bcuninstaller.com/"
   },
   {
     "id": "mpv",
@@ -754,7 +873,11 @@
       "https://www.reddit.com/r/VLC/comments/1mxwn0o/best_video_player_2025_for_windows_11_smoother/",
       "https://github.com/0GMou/mpv2winget/releases/tag/v0.42.0"
     ],
-    "presets": ["minimal", "gamer"]
+    "presets": [
+      "minimal",
+      "gamer"
+    ],
+    "download": "https://github.com/shinchiro/mpv-winbuild-cmake"
   },
   {
     "id": "vlc",
@@ -770,7 +893,8 @@
       "https://www.reddit.com/r/software/comments/1mggky8/best_media_player_for_windows_1011/",
       "https://www.videolan.org/vlc/"
     ],
-    "presets": []
+    "presets": [],
+    "download": "https://www.videolan.org/vlc/"
   },
   {
     "id": "stremio",
@@ -786,7 +910,8 @@
       "https://www.reddit.com/r/Stremio/comments/wi1895/how_can_i_play_with_mpv_instead_of_vlc_on_windows/",
       "https://www.stremio.com/"
     ],
-    "presets": []
+    "presets": [],
+    "download": "https://www.stremio.com/"
   },
   {
     "id": "obs-studio",
@@ -802,7 +927,10 @@
       "https://www.reddit.com/r/pcgaming/comments/z89nq4/is_obs_still_the_best_screen_recorder_and/",
       "https://github.com/obsproject/obs-studio/releases/tag/33.0.3"
     ],
-    "presets": ["gamer"]
+    "presets": [
+      "gamer"
+    ],
+    "download": "https://obsproject.com/"
   },
   {
     "id": "playnite",
@@ -818,7 +946,10 @@
       "https://www.reddit.com/r/pcgaming/comments/1q6yat3/dont_sleep_on_playnite_the_best_imo_frontend_for/",
       "https://github.com/JosefNemec/Playnite/releases/tag/10.67"
     ],
-    "presets": ["gamer"]
+    "presets": [
+      "gamer"
+    ],
+    "download": "https://playnite.link/"
   },
   {
     "id": "heroic-games-launcher",
@@ -834,7 +965,10 @@
       "https://www.reddit.com/r/HeroicGamesLauncher/",
       "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/releases"
     ],
-    "presets": ["gamer"]
+    "presets": [
+      "gamer"
+    ],
+    "download": "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher"
   },
   {
     "id": "figma",
@@ -850,7 +984,10 @@
       "https://www.reddit.com/r/Windows11/comments/18mwx36/how_to_remove_this_annoying_figma_desktop_option/",
       "https://www.figma.com/downloads/"
     ],
-    "presets": ["designer"]
+    "presets": [
+      "designer"
+    ],
+    "download": "https://www.figma.com/downloads/"
   },
   {
     "id": "blender",
@@ -866,7 +1003,10 @@
       "https://www.reddit.com/r/Windows11/comments/1ml6eha/blender_is_native_on_windows_11_on_arm/",
       "https://www.blender.org/"
     ],
-    "presets": ["designer"]
+    "presets": [
+      "designer"
+    ],
+    "download": "https://www.blender.org/download/"
   },
   {
     "id": "keepassxc",
@@ -882,7 +1022,10 @@
       "https://www.reddit.com/r/sysadmin/comments/rgvr7e/how_do_you_manage_logins_ssh_etc/",
       "https://github.com/keepassxreboot/keepassxc/releases/tag/2.8.0"
     ],
-    "presets": ["developer-no-ai"]
+    "presets": [
+      "developer-no-ai"
+    ],
+    "download": "https://keepassxc.org/"
   },
   {
     "id": "proton-pass",
@@ -898,7 +1041,10 @@
       "https://www.reddit.com/r/PasswordManagers/comments/1s1gb4r/ive_been_using_proton_pass_and_proton_vpn_but/",
       "https://proton.me/pass"
     ],
-    "presets": ["designer"]
+    "presets": [
+      "designer"
+    ],
+    "download": "https://proton.me/pass"
   },
   {
     "id": "mullvad-vpn",
@@ -914,7 +1060,10 @@
       "https://www.reddit.com/r/mullvadvpn/comments/1m0fpph/mullvadvpn_vs_protonvpn/",
       "https://github.com/mullvad/mullvadvpn-app/releases/tag/2026.6"
     ],
-    "presets": ["gamer"]
+    "presets": [
+      "gamer"
+    ],
+    "download": "https://mullvad.net/"
   },
   {
     "id": "tailscale",
@@ -930,7 +1079,11 @@
       "https://www.reddit.com/r/sysadmin/comments/1h8lqd4/does_anyone_use_tailscale_in_an_enterprise/",
       "https://tailscale.com/changelog/#2026-12-03-client"
     ],
-    "presets": ["developer", "developer-no-ai"]
+    "presets": [
+      "developer",
+      "developer-no-ai"
+    ],
+    "download": "https://tailscale.com/download"
   },
   {
     "id": "portmaster",
@@ -946,7 +1099,8 @@
       "https://safing.io/",
       "https://github.com/safing/portmaster/releases/tag/v2.2.9"
     ],
-    "presets": []
+    "presets": [],
+    "download": "https://safing.io/"
   },
   {
     "id": "cryptomator",
@@ -962,6 +1116,7 @@
       "https://www.reddit.com/r/Cryptomator/new/",
       "https://github.com/cryptomator/cryptomator/releases/tag/1.19.7"
     ],
-    "presets": []
+    "presets": [],
+    "download": "https://cryptomator.org/"
   }
 ]

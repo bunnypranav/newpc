@@ -1,0 +1,59 @@
+---
+import '../styles/global.css'
+
+interface Props {
+  title: string
+  description: string
+  doc?: boolean
+  nav?: 'picker' | 'guides'
+}
+
+const { title, description, doc = false, nav } = Astro.props
+// Astro.site is the production origin; fall back to the request origin in dev.
+const canonical = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin)
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#173a86" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta name="twitter:card" content="summary" />
+  </head>
+  <body>
+    <div class="desktop">
+      <div class:list={['window', { 'window--doc': doc }]}>
+        <header class="titlebar">
+          <a class="titlebar__brand" href="/">
+            <img src="/favicon.svg" alt="" width="18" height="18" />
+            WinFirst
+          </a>
+          <span class="titlebar__by">
+            by <a href="https://github.com/nAItiklearn" rel="noopener" target="_blank">@nAItiklearn</a>
+          </span>
+          <nav class="titlebar__nav" aria-label="Site">
+            <a href="/" aria-current={nav === 'picker' ? 'page' : undefined}>Picker</a>
+            <a href="/guides" aria-current={nav === 'guides' ? 'page' : undefined}>Guides</a>
+            <a href="https://github.com/nAItiklearn/newpc" rel="noopener" target="_blank">GitHub</a>
+          </nav>
+          <div class="caption" aria-hidden="true">
+            <span><svg viewBox="0 0 10 10"><path d="M0 5h10" stroke="currentColor" /></svg></span>
+            <span><svg viewBox="0 0 10 10"><rect x=".5" y=".5" width="9" height="9" fill="none" stroke="currentColor" /></svg></span>
+            <span><svg viewBox="0 0 10 10"><path d="M0 0l10 10M10 0L0 10" stroke="currentColor" /></svg></span>
+          </div>
+        </header>
+        <slot />
+      </div>
+    </div>
+    <slot name="after" />
+  </body>
+</html>

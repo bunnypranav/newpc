@@ -1,0 +1,19 @@
+{
+  "name": "winfirst",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "New Windows PC? Pick the apps everyone installs first and get one winget command.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "node scripts/check.mjs"
+  },
+  "dependencies": {
+    "astro": "^7.5.2",
+    "gsap": "^3.15.1",
+    "lenis": "^1.3.31"
+  }
+}

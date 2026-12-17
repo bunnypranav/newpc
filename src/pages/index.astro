@@ -1,0 +1,206 @@
+---
+import Base from '../layouts/Base.astro'
+import AppIcon from '../components/AppIcon.astro'
+import { apps, categories, PRESETS, presetApps, monogram, hue, sourceLabel, iconFor } from '../lib/apps'
+
+const clientData = apps.map((a) => ({
+  id: a.id,
+  name: a.name,
+  winget_id: a.winget_id,
+  category: a.category,
+  summary: a.summary,
+  license: a.license,
+  version: a.version,
+  latest_release: a.latest_release,
+  presets: a.presets,
+  download: a.download,
+  sources: a.sources,
+  source: sourceLabel(a),
+  mono: monogram(a.name),
+  hue: hue(a.id),
+  icon: iconFor(a.id),
+}))
+// Escape "<" so app text can never close the JSON script tag.
+const json = JSON.stringify(clientData).replace(/</g, '\\u003c')
+const presetJson = JSON.stringify(PRESETS.map((p) => p.id))
+---
+
+<Base
+  title="WinFirst: set up a new Windows PC with one winget command"
+  description={`New Windows PC? Pick from ${apps.length} apps people install first and get one winget command. Free, no account, nothing runs until you paste it.`}
+  nav="picker"
+>
+  <div class="app">
+    <aside class="sidebar" id="sidebar" aria-label="Presets and categories">
+      <div>
+        <h2>Start from</h2>
+        <ul class="side-list">
+          {
+            PRESETS.map((p) => (
+              <li>
+                <button class="side-item" type="button" data-preset={p.id} aria-pressed="false">
+                  {p.label}
+                  <span class="side-item__count">{presetApps(p.id).length}</span>
+                </button>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+      <div>
+        <h2>Categories</h2>
+        <ul class="side-list">
+          {
+            categories.map((c) => (
+              <li>
+                <a class="side-item" href={`#${c.slug}`} data-jump={c.slug}>
+                  {c.label}
+                  <span class="side-item__count" data-cat-count={c.name}>0</span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+      <div class="sidebar__foot">
+        <a href="/guides">Guides</a>
+        <a href="#faq" data-jump="faq">FAQ</a>
+        <a href="https://github.com/nAItiklearn/newpc" rel="noopener" target="_blank">GitHub</a>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="toolbar">
+        <button class="btn btn--icon menu-btn" type="button" id="menu-btn" aria-controls="sidebar" aria-expanded="false" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
+        </button>
+        <label class="search">
+          <span class="sr-only">Search apps</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+          <input id="search" type="search" placeholder={`Search ${apps.length} apps`} autocomplete="off" />
+          <kbd aria-hidden="true">/</kbd>
+        </label>
+        <button class="btn btn--primary" type="button" data-copy>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2" /><path d="M5 15V5a2 2 0 0 1 2-2h10" /></svg>
+          <span>Copy command</span>
+        </button>
+      </div>
+
+      <div class="scroller" id="scroller">
+        <div class="content" id="content">
+          <section class="intro">
+            <h1>New Windows PC? Here's what everyone installs first.</h1>
+            <p>The recommended apps are already picked. Click a card to add or remove it, then paste one command into PowerShell.</p>
+          </section>
+
+          <section class="stats" aria-label="Summary">
+            <div class="stat"><b data-stat="selected">0</b><span>apps selected</span></div>
+            <div class="stat"><b data-stat="winget">0</b><span>via winget</span></div>
+            <div class="stat"><b>0</b><span>manual downloads</span></div>
+            <div class="stat"><b>{categories.length}</b><span>categories</span></div>
+          </section>
+
+          <section class="command" aria-labelledby="cmd-title">
+            <div class="command__head">
+              <h2 id="cmd-title">Your command</h2>
+              <div class="command__actions">
+                <button class="btn btn--icon" type="button" data-share aria-label="Copy share link" title="Copy share link">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7" /><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7" /></svg>
+                </button>
+                <button class="btn btn--icon" type="button" data-download aria-label="Download .ps1 script" title="Download .ps1 script">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" /></svg>
+                </button>
+                <button class="btn btn--icon" type="button" data-copy aria-label="Copy command" title="Copy command">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="12" height="12" rx="2" /><path d="M5 15V5a2 2 0 0 1 2-2h10" /></svg>
+                </button>
+              </div>
+            </div>
+            <pre id="command" aria-live="polite"><span class="command__empty">Pick at least one app.</span></pre>
+          </section>
+
+          {
+            categories.map((c) => (
+              <section class="cat" id={c.slug} data-cat={c.name}>
+                <h2>
+                  {c.label}
+                  <span>{c.apps.length}</span>
+                </h2>
+                <div class="grid">
+                  {c.apps.map((a) => (
+                    <div class="card" data-app={a.id} data-search={`${a.name} ${a.summary} ${c.label}`.toLowerCase()}>
+                      <button class="card__toggle" type="button" aria-pressed="false" aria-label={`${a.name}: add to install list`} />
+                      <AppIcon id={a.id} name={a.name} check />
+                      <span class="card__text">
+                        <span class="card__name">{a.name}</span>
+                        {a.recommended ? <span class="pill">Recommended</span> : <span class="card__sub">{sourceLabel(a)}</span>}
+                      </span>
+                      <button class="btn btn--icon card__info" type="button" data-info={a.id} aria-label={`About ${a.name}`}>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                          <circle cx="12" cy="12" r="9" />
+                          <path d="M12 11v5M12 8h.01" />
+                        </svg>
+                      </button>
+                    </div>
+                  ))}
+                </div>
+              </section>
+            ))
+          }
+
+          <p class="empty" id="no-results" hidden>No apps match that search.</p>
+
+          <section class="faq" id="faq">
+            <h2>Questions</h2>
+            <details>
+              <summary>What should I install on a new Windows PC?</summary>
+              <p>Most people start with a better browser, PowerToys, a fast file search like Everything, an archive tool like NanaZip and a media player. Developers add Windows Terminal, an editor and AI tools. WinFirst starts you with that list and lets you change it.</p>
+            </details>
+            <details>
+              <summary>How do I install several apps at once?</summary>
+              <p>Pick your apps, copy the command and paste it into PowerShell. It runs <code>winget install</code> for each app, one after another. You can also download the <code>.ps1</code> script, which does the same and lists anything that failed.</p>
+            </details>
+            <details>
+              <summary>Is there a Ninite for winget?</summary>
+              <p>WinFirst works like Ninite but uses winget, the package manager built into Windows. Apps install from their official sources and update later with <code>winget upgrade --all</code>.</p>
+            </details>
+            <details>
+              <summary>How do I get winget?</summary>
+              <p>It comes with Windows 11 and recent Windows 10 as part of App Installer. If <code>winget</code> isn't found, update App Installer from the Microsoft Store.</p>
+            </details>
+            <details>
+              <summary>Is it safe?</summary>
+              <p>Every app here has an official winget package, a release in the last 12 months and no known bundled adware. winget checks each installer's SHA-256 hash before it runs.</p>
+            </details>
+            <details>
+              <summary>Does WinFirst change anything on my PC?</summary>
+              <p>No. It only builds a command. Nothing runs until you paste it into PowerShell yourself. It's free, has no account, and your picks live only in the page link.</p>
+            </details>
+          </section>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <Fragment slot="after">
+    <nav class="taskbar" aria-label="Selected apps">
+      <div class="taskbar__apps" id="dock"></div>
+      <span class="taskbar__sep" aria-hidden="true"></span>
+      <button class="btn btn--icon" type="button" id="clear" aria-label="Clear all" title="Clear all">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13" /></svg>
+      </button>
+    </nav>
+
+    <dialog id="info" aria-labelledby="info-name">
+      <div class="info" id="info-body"></div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status"></div>
+
+    <script type="application/json" id="apps-data" set:html={json} />
+    <script type="application/json" id="presets-data" set:html={presetJson} />
+  </Fragment>
+</Base>
+
+<script>
+  import '../scripts/picker.ts'
+</script>
