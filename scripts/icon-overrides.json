@@ -27,5 +27,6 @@
     "playnite":  "https://raw.githubusercontent.com/JosefNemec/Playnite/master/media/playnite-logo-default.svg",
     "heroic-games-launcher":  "https://github.com/Heroic-Games-Launcher.png?size=256",
     "blender":  "https://raw.githubusercontent.com/blender/blender/main/release/darwin/blender_liquid_glass.icon/Assets/Blender%20Logo.svg",
-    "cryptomator":  "https://raw.githubusercontent.com/cryptomator/cryptomator/develop/src/main/resources/img/logo128@2x.png"
+    "cryptomator":  "https://raw.githubusercontent.com/cryptomator/cryptomator/develop/src/main/resources/img/logo128@2x.png",
+    "raycast":  "https://github.com/raycast.png?size=256"
 }
