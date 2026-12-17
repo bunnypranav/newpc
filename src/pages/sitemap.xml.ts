@@ -6,6 +6,7 @@ export const GET: APIRoute = ({ site }) => {
   const paths = [
     '/',
     '/guides',
+    '/submit',
     ...PRESETS.map((p) => `/setup/${p.id}`),
     ...categories.map((c) => `/best/${c.slug}`),
     ...COMPARISONS.map(([a, b]) => `/compare/${a}-vs-${b}`),

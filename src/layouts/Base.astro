@@ -5,7 +5,7 @@ interface Props {
   title: string
   description: string
   doc?: boolean
-  nav?: 'picker' | 'guides'
+  nav?: 'picker' | 'guides' | 'submit'
 }
 
 const { title, description, doc = false, nav } = Astro.props
@@ -44,6 +44,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin)
           <nav class="titlebar__nav" aria-label="Site">
             <a href="/" aria-current={nav === 'picker' ? 'page' : undefined}>Picker</a>
             <a href="/guides" aria-current={nav === 'guides' ? 'page' : undefined}>Guides</a>
+            <a href="/submit" aria-current={nav === 'submit' ? 'page' : undefined}>Submit an app</a>
             <a href="https://github.com/nAItiklearn/newpc" rel="noopener" target="_blank">GitHub</a>
           </nav>
           <button class="theme-btn" type="button" id="theme-btn" aria-label="Switch to dark theme" title="Switch theme">

@@ -1,0 +1,118 @@
+---
+import Base from '../layouts/Base.astro'
+import { categories } from '../lib/apps'
+
+// Web3Forms access keys are designed to be public; it lives in an env var so it
+// can be rotated without a code change. Without it the form shows a notice.
+const key = import.meta.env.PUBLIC_WEB3FORMS_KEY ?? ''
+---
+
+<Base
+  title="Submit an app | WinFirst"
+  description="Suggest a Windows app for WinFirst. Send its name and website or repo, and it may be added to the list."
+  doc
+  nav="submit"
+>
+  <div class="doc">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Picker</a> / Submit an app</nav>
+    <h1>Submit an app</h1>
+    <p class="lede">Built a Windows app people should install first? Send it in. Apps are added when they have an official winget package, a release in the last 12 months and no bundled adware.</p>
+
+    <form class="form" id="submit-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+      <input type="hidden" name="access_key" value={key} />
+      <input type="hidden" name="subject" value="New WinFirst app submission" />
+      <input type="hidden" name="from_name" value="WinFirst" />
+      <!-- Spam trap: real people never see or fill this. -->
+      <input type="checkbox" name="botcheck" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+      <label class="field">
+        <span>App name</span>
+        <input name="app_name" required maxlength="80" autocomplete="off" placeholder="e.g. Zed" />
+      </label>
+
+      <label class="field">
+        <span>Website or repository</span>
+        <input name="app_url" type="url" required maxlength="300" inputmode="url" placeholder="https://" />
+      </label>
+
+      <div class="field-row">
+        <label class="field">
+          <span>winget ID <em>optional</em></span>
+          <input name="winget_id" maxlength="100" pattern="[A-Za-z0-9][A-Za-z0-9.\-_+]{1,99}" autocomplete="off" placeholder="Publisher.App" />
+        </label>
+        <label class="field">
+          <span>Category</span>
+          <select name="category">
+            {categories.map((c) => <option>{c.label}</option>)}
+            <option>Other</option>
+          </select>
+        </label>
+      </div>
+
+      <label class="field">
+        <span>What does it do? <em>optional</em></span>
+        <textarea name="description" rows="3" maxlength="400" placeholder="One or two sentences"></textarea>
+      </label>
+
+      <label class="field">
+        <span>Your email <em>optional, for a reply</em></span>
+        <input name="email" type="email" maxlength="120" autocomplete="email" placeholder="you@example.com" />
+      </label>
+
+      <div class="form__actions">
+        <button class="btn btn--primary" type="submit" disabled={!key}>Send submission</button>
+        <p class="form__status" id="form-status" role="status" aria-live="polite">
+          {!key && 'Submissions open soon.'}
+        </p>
+      </div>
+    </form>
+  </div>
+</Base>
+
+<script>
+  const form = document.getElementById('submit-form') as HTMLFormElement
+  const status = document.getElementById('form-status')!
+  const btn = form.querySelector('button[type="submit"]') as HTMLButtonElement
+
+  const setStatus = (msg: string, ok = false) => {
+    status.textContent = msg
+    status.dataset.state = ok ? 'ok' : 'error'
+  }
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault()
+    const data = new FormData(form)
+    if (data.get('botcheck')) return
+
+    const name = String(data.get('app_name') ?? '').trim()
+    const url = String(data.get('app_url') ?? '').trim()
+    let validUrl = false
+    try {
+      validUrl = ['https:', 'http:'].includes(new URL(url).protocol)
+    } catch {}
+    if (!name) return setStatus('Add the app name.')
+    if (!validUrl) return setStatus('Add a full link that starts with https://')
+    if (!form.checkValidity()) return setStatus('Check the highlighted fields.')
+
+    btn.disabled = true
+    setStatus('Sending…', true)
+    try {
+      const res = await fetch(form.action, {
+        method: 'POST',
+        headers: { Accept: 'application/json' },
+        body: data,
+      })
+      const json = await res.json().catch(() => ({}))
+      if (res.ok && json.success) {
+        form.reset()
+        setStatus('Thanks. Your submission was sent.', true)
+      } else {
+        setStatus('That didn’t go through. Try again in a minute.')
+      }
+    } catch {
+      setStatus('No connection. Check your internet and try again.')
+    } finally {
+      btn.disabled = false
+    }
+  })
+</script>
