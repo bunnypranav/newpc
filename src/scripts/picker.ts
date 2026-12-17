@@ -11,7 +11,6 @@ interface ClientApp {
   summary: string
   license: string
   version: string
-  latest_release: string
   presets: string[]
   download: string
   sources: string[]
@@ -23,7 +22,8 @@ interface ClientApp {
 
 const readJson = <T>(id: string): T => JSON.parse(document.getElementById(id)!.textContent || 'null')
 const APPS = readJson<ClientApp[]>('apps-data')
-const PRESETS = readJson<string[]>('presets-data')
+const PRESET_DATA = readJson<{ ids: string[]; default: string }>('presets-data')
+const PRESETS = PRESET_DATA.ids
 const byId = new Map(APPS.map((a) => [a.id, a]))
 const order = new Map(APPS.map((a, i) => [a.id, i]))
 const SITE = location.origin
@@ -241,7 +241,7 @@ function openInfo(id: string) {
   const dl = el('dl')
   const rows: [string, Node][] = [
     ['License', document.createTextNode(app.license)],
-    ['Version', document.createTextNode(`${app.version} · ${app.latest_release}`)],
+    ['Version', document.createTextNode(app.version)],
     ['Source', document.createTextNode(app.source)],
     ['winget ID', el('code', app.winget_id)],
   ]
@@ -404,7 +404,7 @@ function loadFromHash() {
     activePreset = null
     selected = new Set(state.apps)
     render()
-  } else applyPreset(state.preset ?? 'developer')
+  } else applyPreset(state.preset ?? PRESET_DATA.default)
 }
 
 loadFromHash()

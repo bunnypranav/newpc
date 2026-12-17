@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro'
 import AppIcon from '../components/AppIcon.astro'
-import { apps, categories, PRESETS, presetApps, monogram, hue, sourceLabel, iconFor } from '../lib/apps'
+import { apps, categories, PRESETS, DEFAULT_PRESET, presetApps, monogram, hue, sourceLabel, iconFor, releaseLabel } from '../lib/apps'
 
 const clientData = apps.map((a) => ({
   id: a.id,
@@ -10,8 +10,7 @@ const clientData = apps.map((a) => ({
   category: a.category,
   summary: a.summary,
   license: a.license,
-  version: a.version,
-  latest_release: a.latest_release,
+  version: releaseLabel(a),
   presets: a.presets,
   download: a.download,
   sources: a.sources,
@@ -22,7 +21,7 @@ const clientData = apps.map((a) => ({
 }))
 // Escape "<" so app text can never close the JSON script tag.
 const json = JSON.stringify(clientData).replace(/</g, '\\u003c')
-const presetJson = JSON.stringify(PRESETS.map((p) => p.id))
+const presetJson = JSON.stringify({ ids: PRESETS.map((p) => p.id), default: DEFAULT_PRESET })
 ---
 
 <Base

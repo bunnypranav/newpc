@@ -28,5 +28,13 @@
     "heroic-games-launcher":  "https://github.com/Heroic-Games-Launcher.png?size=256",
     "blender":  "https://raw.githubusercontent.com/blender/blender/main/release/darwin/blender_liquid_glass.icon/Assets/Blender%20Logo.svg",
     "cryptomator":  "https://raw.githubusercontent.com/cryptomator/cryptomator/develop/src/main/resources/img/logo128@2x.png",
-    "raycast":  "https://github.com/raycast.png?size=256"
+    "raycast":  "https://github.com/raycast.png?size=256",
+    "libreoffice":  "https://github.com/LibreOffice.png?size=256",
+    "pdf24":  "https://www.pdf24.org/apple-touch-icon.png",
+    "sumatrapdf":  "https://github.com/sumatrapdfreader.png?size=256",
+    "epic-games":  "https://github.com/EpicGames.png?size=256",
+    "gimp":  "https://commons.wikimedia.org/wiki/Special:FilePath/The_GIMP_icon_-_gnome.svg",
+    "onlyoffice":  "https://github.com/ONLYOFFICE.png?size=256",
+    "discord":  "https://github.com/discord.png?size=256",
+    "google-drive":  "https://commons.wikimedia.org/wiki/Special:FilePath/Google_Drive_icon_(2020).svg"
 }

@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro'
 import AppIcon from '../../components/AppIcon.astro'
-import { COMPARISONS, byId, categoryOf, sourceLabel, type App } from '../../lib/apps'
+import { COMPARISONS, byId, categoryOf, sourceLabel, releaseLabel, type App } from '../../lib/apps'
 import { buildCommand } from '../../lib/command'
 
 export function getStaticPaths() {
@@ -16,7 +16,7 @@ const rows: [string, (x: App) => string][] = [
   ['What it is', (x) => x.summary],
   ['Category', (x) => categoryOf(x).label],
   ['License', (x) => x.license],
-  ['Latest version', (x) => `${x.version} (${x.latest_release})`],
+  ['Latest version', (x) => releaseLabel(x)],
   ['Installs from', (x) => sourceLabel(x)],
   ['WinFirst pick', (x) => (x.recommended ? 'Recommended' : 'Alternative')],
 ]

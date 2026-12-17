@@ -25,27 +25,35 @@ export interface Category {
   apps: App[]
 }
 
-// Short sidebar labels; the long names stay in apps.json for the research trail.
+// Sidebar order and short labels; the long names stay in apps.json for the research trail.
 const CATEGORY_META: Record<string, { label: string; slug: string }> = {
-  'Package managers': { label: 'Package managers', slug: 'package-managers' },
+  Browsers: { label: 'Browsers', slug: 'browsers' },
+  'Chat and calls': { label: 'Chat & calls', slug: 'chat' },
+  'Office and PDF': { label: 'Office & PDF', slug: 'office' },
+  Notes: { label: 'Notes', slug: 'notes' },
+  'AI assistants': { label: 'AI assistants', slug: 'ai' },
+  Utilities: { label: 'Utilities', slug: 'utilities' },
   'Windows tweaks/window management': { label: 'Window tools', slug: 'window-tools' },
   'Launchers and search': { label: 'Launchers', slug: 'launchers' },
-  Terminals: { label: 'Terminals', slug: 'terminals' },
-  'Editors and AI coding tools': { label: 'Editors & AI', slug: 'editors-ai' },
-  Browsers: { label: 'Browsers', slug: 'browsers' },
-  Notes: { label: 'Notes', slug: 'notes' },
-  'Utilities (archive, screenshot, volume, clipboard)': { label: 'Utilities', slug: 'utilities' },
-  'Media and games': { label: 'Media & games', slug: 'media-games' },
+  Media: { label: 'Media', slug: 'media' },
+  'Design and photo': { label: 'Design & photo', slug: 'design' },
+  Games: { label: 'Games', slug: 'games' },
+  'PC health': { label: 'PC health', slug: 'pc-health' },
   'Security/privacy': { label: 'Security', slug: 'security' },
+  Terminals: { label: 'Terminals', slug: 'terminals' },
+  'Editors and AI coding tools': { label: 'Code editors', slug: 'editors' },
 }
 
 export const PRESETS = [
+  { id: 'essentials', label: 'Essentials', title: 'Essential apps for a new Windows PC' },
   { id: 'developer', label: 'Developer', title: 'New Windows PC setup for developers' },
   { id: 'developer-no-ai', label: 'Developer, no AI', title: 'New Windows PC setup for developers, without AI apps' },
   { id: 'designer', label: 'Designer', title: 'New Windows PC setup for designers' },
-  { id: 'minimal', label: 'Minimal', title: 'Minimal new Windows PC setup' },
   { id: 'gamer', label: 'Gamer', title: 'New Windows PC setup for gamers' },
+  { id: 'minimal', label: 'Minimal', title: 'Minimal new Windows PC setup' },
 ] as const
+
+export const DEFAULT_PRESET = 'essentials'
 
 // winget IDs are validated by the same regex the command builder uses.
 const SAFE_SLUG = /^[a-z0-9][a-z0-9-]*$/
@@ -102,9 +110,14 @@ export function hue(id: string) {
 }
 
 export const COMPARISONS: [string, string][] = [
+  ['chrome', 'brave'],
   ['zen-browser', 'helium'],
   ['brave', 'firefox'],
-  ['glazewm', 'komorebi'],
+  ['whatsapp', 'telegram'],
+  ['libreoffice', 'onlyoffice'],
+  ['chatgpt', 'claude'],
+  ['gimp', 'paintnet'],
+  ['krita', 'gimp'],
   ['everything', 'flow-launcher'],
   ['windows-terminal', 'warp'],
   ['zed', 'vscode'],
@@ -114,4 +127,8 @@ export const COMPARISONS: [string, string][] = [
   ['obsidian', 'notion'],
   ['keepassxc', 'proton-pass'],
   ['mpv', 'vlc'],
+  ['hwinfo', 'cpu-z'],
 ]
+
+// "2026-12-09" or, for Microsoft Store apps that update themselves, a plain note.
+export const releaseLabel = (a: App) => (a.latest_release ? `${a.version} · ${a.latest_release}` : 'Updates through the Microsoft Store')

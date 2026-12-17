@@ -2,7 +2,7 @@
   {
     "id": "unigetui",
     "name": "UniGetUI",
-    "category": "Package managers",
+    "category": "Utilities",
     "winget_id": "Devolutions.UniGetUI",
     "summary": "Clean GUI wrapper to install, update, and batch-manage WinGet, Scoop, Chocolatey, Pip, and npm packages in one place.",
     "license": "open source",
@@ -21,57 +21,6 @@
     "download": "https://devolutions.net/unigetui/"
   },
   {
-    "id": "chocolatey",
-    "name": "Chocolatey",
-    "category": "Package managers",
-    "winget_id": "Chocolatey.Chocolatey",
-    "summary": "Battle-tested Windows CLI package manager favored by sysadmins for scripted workstation provisioning and enterprise apps.",
-    "license": "open source",
-    "latest_release": "2026-12-09",
-    "version": "2.8.0.0",
-    "recommended": false,
-    "sources": [
-      "https://www.reddit.com/r/sysadmin/comments/1kxh2w5/i_just_discovered_unigetui_for_windows_what_other/",
-      "https://github.com/chocolatey/choco/releases/tag/2.8.0"
-    ],
-    "presets": [],
-    "download": "https://github.com/chocolatey/choco"
-  },
-  {
-    "id": "topgrade",
-    "name": "Topgrade",
-    "category": "Package managers",
-    "winget_id": "topgrade-rs.topgrade",
-    "summary": "Single-command CLI updater that upgrades WinGet, Scoop, Chocolatey, WSL, cargo, pip, and npm packages together.",
-    "license": "open source",
-    "latest_release": "2026-12-06",
-    "version": "18.0.0",
-    "recommended": false,
-    "sources": [
-      "https://www.reddit.com/r/Windows11/comments/1jxjfmx/list_lets_talk_about_the_software_you_cant_live/",
-      "https://github.com/topgrade-rs/topgrade/releases/tag/v18.0.0"
-    ],
-    "presets": [],
-    "download": "https://github.com/topgrade-rs/topgrade"
-  },
-  {
-    "id": "rscoop",
-    "name": "Rscoop",
-    "category": "Package managers",
-    "winget_id": "AmarBego.Rscoop",
-    "summary": "Fast Rust/Tauri desktop GUI for the Scoop package manager with bucket browsing and keyboard-first search.",
-    "license": "open source",
-    "latest_release": "2026-11-06",
-    "version": "1.12.0",
-    "recommended": false,
-    "sources": [
-      "https://github.com/AmarBego/Rscoop",
-      "https://github.com/AmarBego/Rscoop/releases/tag/v1.12.0"
-    ],
-    "presets": [],
-    "download": "https://github.com/AmarBego/Rscoop"
-  },
-  {
     "id": "powertoys",
     "name": "Microsoft PowerToys",
     "category": "Windows tweaks/window management",
@@ -87,6 +36,7 @@
       "https://github.com/microsoft/PowerToys/releases/tag/v0.102.3290"
     ],
     "presets": [
+      "essentials",
       "developer",
       "developer-no-ai",
       "designer",
@@ -134,23 +84,6 @@
       "developer-no-ai"
     ],
     "download": "https://github.com/glzr-io/glazewm"
-  },
-  {
-    "id": "komorebi",
-    "name": "komorebi",
-    "category": "Windows tweaks/window management",
-    "winget_id": "LGUG2Z.komorebi",
-    "summary": "Scriptable tiling window manager for Windows inspired by bspwm with deep workspace and multi-monitor rules.",
-    "license": "freemium",
-    "latest_release": "2026-05-03",
-    "version": "0.1.41",
-    "recommended": false,
-    "sources": [
-      "https://www.reddit.com/r/Windows11/comments/1rg6e70/this_is_windows_btw3/",
-      "https://github.com/LGUG2Z/komorebi/releases/tag/v0.1.41"
-    ],
-    "presets": [],
-    "download": "https://github.com/LGUG2Z/komorebi"
   },
   {
     "id": "auto-dark-mode",
@@ -224,6 +157,7 @@
       "https://www.voidtools.com/Changes.txt"
     ],
     "presets": [
+      "essentials",
       "developer",
       "developer-no-ai",
       "minimal"
@@ -289,23 +223,6 @@
     "download": "https://github.com/QL-Win/QuickLook"
   },
   {
-    "id": "fluent-search",
-    "name": "Fluent Search",
-    "category": "Launchers and search",
-    "winget_id": "BlastApps.FluentSearch",
-    "summary": "Fast Windows 11 search bar that searches apps, files, browser tabs, in-app UI controls, and screen text.",
-    "license": "free",
-    "latest_release": "2026-11-01",
-    "version": "1.0.1.4",
-    "recommended": false,
-    "sources": [
-      "https://www.fluentsearch.net/blog",
-      "https://www.reddit.com/r/Windows11/comments/1jxjfmx/list_lets_talk_about_the_software_you_cant_live/"
-    ],
-    "presets": [],
-    "download": "https://fluentsearch.net"
-  },
-  {
     "id": "windows-terminal",
     "name": "Windows Terminal",
     "category": "Terminals",
@@ -344,40 +261,6 @@
       "developer-no-ai"
     ],
     "download": "https://microsoft.com/PowerShell"
-  },
-  {
-    "id": "alacritty",
-    "name": "Alacritty",
-    "category": "Terminals",
-    "winget_id": "Alacritty.Alacritty",
-    "summary": "Minimal, OpenGL GPU-accelerated terminal emulator focused on raw latency and simplicity.",
-    "license": "open source",
-    "latest_release": "2026-04-06",
-    "version": "0.17.0",
-    "recommended": false,
-    "sources": [
-      "https://www.reddit.com/r/vim/comments/1dvub38/which_terminal_to_use_for_neovim_on_windows_11/",
-      "https://github.com/alacritty/alacritty/releases/tag/v0.17.0"
-    ],
-    "presets": [],
-    "download": "https://github.com/alacritty/alacritty"
-  },
-  {
-    "id": "rio",
-    "name": "Rio",
-    "category": "Terminals",
-    "winget_id": "raphamorim.rio",
-    "summary": "Hardware-accelerated Rust terminal emulator with crisp font rendering, tabs, splits, and low input latency.",
-    "license": "open source",
-    "latest_release": "2026-11-15",
-    "version": "0.5.32",
-    "recommended": false,
-    "sources": [
-      "https://github.com/raphamorim/rio/releases/tag/v0.5.32",
-      "https://www.reddit.com/r/devtools/comments/1rm6s09/a_better_terminal_on_windows11_for_agentic_coding/"
-    ],
-    "presets": [],
-    "download": "https://github.com/raphamorim/rio"
   },
   {
     "id": "warp",
@@ -639,23 +522,6 @@
     "download": "https://www.mozilla.org/firefox/"
   },
   {
-    "id": "librewolf",
-    "name": "LibreWolf",
-    "category": "Browsers",
-    "winget_id": "LibreWolf.LibreWolf",
-    "summary": "Hardened Firefox fork with telemetry stripped, uBlock Origin preinstalled, and strict privacy defaults.",
-    "license": "open source",
-    "latest_release": "2026-12-07",
-    "version": "162.0-1",
-    "recommended": false,
-    "sources": [
-      "https://www.reddit.com/r/browsers/comments/1x68lxx/soft_and_secure_alternatives_to_zen_browser/",
-      "https://codeberg.org/librewolf/bsys6/releases/tag/162.0-1"
-    ],
-    "presets": [],
-    "download": "https://librewolf.net/"
-  },
-  {
     "id": "obsidian",
     "name": "Obsidian",
     "category": "Notes",
@@ -696,23 +562,6 @@
     "download": "https://www.notion.com/desktop"
   },
   {
-    "id": "anytype",
-    "name": "Anytype",
-    "category": "Notes",
-    "winget_id": "AnyAssociation.Anytype",
-    "summary": "Local-first, end-to-end encrypted object database and Notion alternative with peer-to-peer sync.",
-    "license": "freemium",
-    "latest_release": "2026-11-03",
-    "version": "0.57.7",
-    "recommended": false,
-    "sources": [
-      "https://www.reddit.com/r/Anytype/comments/1rdbjjy/for_those_who_switched_tools_in_the_last_6_months/",
-      "https://www.reddit.com/r/PKMS/comments/1e6d76o/deciding_whether_or_not_to_switch_to_anytype_from/"
-    ],
-    "presets": [],
-    "download": "https://download.anytype.io/"
-  },
-  {
     "id": "joplin",
     "name": "Joplin",
     "category": "Notes",
@@ -732,7 +581,7 @@
   {
     "id": "nanazip",
     "name": "NanaZip",
-    "category": "Utilities (archive, screenshot, volume, clipboard)",
+    "category": "Utilities",
     "winget_id": "M2Team.NanaZip",
     "summary": "Modern open-source 7-Zip fork tailored for Windows 11 with native Mica UI and modern right-click menu support.",
     "license": "open source",
@@ -744,6 +593,7 @@
       "https://github.com/M2Team/NanaZip/releases/tag/7.0.1882.0"
     ],
     "presets": [
+      "essentials",
       "developer",
       "developer-no-ai",
       "minimal",
@@ -754,7 +604,7 @@
   {
     "id": "sharex",
     "name": "ShareX",
-    "category": "Utilities (archive, screenshot, volume, clipboard)",
+    "category": "Utilities",
     "winget_id": "ShareX.ShareX",
     "summary": "Powerhouse open-source screenshot, screen recording, annotation, scrolling capture, and workflow automation tool.",
     "license": "open source",
@@ -766,6 +616,7 @@
       "https://github.com/ShareX/ShareX/releases/tag/v22.5.0"
     ],
     "presets": [
+      "essentials",
       "designer",
       "gamer"
     ],
@@ -774,7 +625,7 @@
   {
     "id": "flameshot",
     "name": "Flameshot",
-    "category": "Utilities (archive, screenshot, volume, clipboard)",
+    "category": "Utilities",
     "winget_id": "Flameshot.Flameshot",
     "summary": "Fast, clean open-source screenshot tool for instant blur, arrows, and pinning captures on top of windows.",
     "license": "open source",
@@ -791,7 +642,7 @@
   {
     "id": "copyq",
     "name": "CopyQ",
-    "category": "Utilities (archive, screenshot, volume, clipboard)",
+    "category": "Utilities",
     "winget_id": "hluk.CopyQ",
     "summary": "Actively maintained open-source clipboard manager with searchable history, tabs, scripting, and image support.",
     "license": "open source",
@@ -808,7 +659,7 @@
   {
     "id": "wiztree",
     "name": "WizTree",
-    "category": "Utilities (archive, screenshot, volume, clipboard)",
+    "category": "PC health",
     "winget_id": "AntibodySoftware.WizTree",
     "summary": "Reads the NTFS Master File Table directly to visualize entire multi-terabyte drives in seconds.",
     "license": "free",
@@ -826,7 +677,7 @@
   {
     "id": "localsend",
     "name": "LocalSend",
-    "category": "Utilities (archive, screenshot, volume, clipboard)",
+    "category": "Utilities",
     "winget_id": "LocalSend.LocalSend",
     "summary": "Open-source cross-platform AirDrop over local Wi-Fi for sending files between Windows, Mac, iOS, and Android.",
     "license": "open source",
@@ -838,6 +689,7 @@
       "https://github.com/localsend/localsend/releases/tag/v1.19.1"
     ],
     "presets": [
+      "essentials",
       "designer"
     ],
     "download": "https://localsend.org/"
@@ -845,7 +697,7 @@
   {
     "id": "bcuninstaller",
     "name": "Bulk Crap Uninstaller",
-    "category": "Utilities (archive, screenshot, volume, clipboard)",
+    "category": "PC health",
     "winget_id": "Klocman.BulkCrapUninstaller",
     "summary": "Open-source batch app uninstaller that cleanly removes leftover registry keys, Store apps, and orphan files.",
     "license": "open source",
@@ -862,7 +714,7 @@
   {
     "id": "mpv",
     "name": "mpv",
-    "category": "Media and games",
+    "category": "Media",
     "winget_id": "shinchiro.mpv",
     "summary": "Minimalist, hardware-accelerated video player that handles high-bitrate 4K/HDR playback without UI bloat.",
     "license": "open source",
@@ -882,7 +734,7 @@
   {
     "id": "vlc",
     "name": "VLC Media Player",
-    "category": "Media and games",
+    "category": "Media",
     "winget_id": "VideoLAN.VLC",
     "summary": "Classic plug-and-play open-source media player that plays virtually every audio and video codec out of the box.",
     "license": "open source",
@@ -893,13 +745,15 @@
       "https://www.reddit.com/r/software/comments/1mggky8/best_media_player_for_windows_1011/",
       "https://www.videolan.org/vlc/"
     ],
-    "presets": [],
+    "presets": [
+      "essentials"
+    ],
     "download": "https://www.videolan.org/vlc/"
   },
   {
     "id": "stremio",
     "name": "Stremio",
-    "category": "Media and games",
+    "category": "Media",
     "winget_id": "Stremio.Stremio",
     "summary": "Modern media center that organizes films, series, and add-on streams in one clean desktop interface.",
     "license": "open source",
@@ -916,7 +770,7 @@
   {
     "id": "obs-studio",
     "name": "OBS Studio",
-    "category": "Media and games",
+    "category": "Media",
     "winget_id": "OBSProject.OBSStudio",
     "summary": "Gold-standard open-source screen recorder and live streamer with NVENC/AMF/AV1 hardware encoding.",
     "license": "open source",
@@ -935,7 +789,7 @@
   {
     "id": "playnite",
     "name": "Playnite",
-    "category": "Media and games",
+    "category": "Games",
     "winget_id": "Playnite.Playnite",
     "summary": "Open-source game library manager unifying Steam, Epic, GOG, Xbox, and emulators with Fullscreen TV mode.",
     "license": "open source",
@@ -954,7 +808,7 @@
   {
     "id": "heroic-games-launcher",
     "name": "Heroic Games Launcher",
-    "category": "Media and games",
+    "category": "Games",
     "winget_id": "HeroicGamesLauncher.HeroicGamesLauncher",
     "summary": "Lightweight open-source launcher for Epic Games, GOG, and Amazon Games without heavy storefront bloat.",
     "license": "open source",
@@ -973,7 +827,7 @@
   {
     "id": "figma",
     "name": "Figma",
-    "category": "Media and games",
+    "category": "Design and photo",
     "winget_id": "Figma.Figma",
     "summary": "Collaborative interface design and prototyping desktop app with native Windows font support.",
     "license": "freemium",
@@ -992,7 +846,7 @@
   {
     "id": "blender",
     "name": "Blender",
-    "category": "Media and games",
+    "category": "Design and photo",
     "winget_id": "BlenderFoundation.Blender",
     "summary": "Industry-grade open-source 3D modeling, animation, Cycles rendering, and compositing suite.",
     "license": "open source",
@@ -1023,6 +877,7 @@
       "https://github.com/keepassxreboot/keepassxc/releases/tag/2.8.0"
     ],
     "presets": [
+      "essentials",
       "developer-no-ai"
     ],
     "download": "https://keepassxc.org/"
@@ -1118,5 +973,462 @@
     ],
     "presets": [],
     "download": "https://cryptomator.org/"
+  },
+  {
+    "id": "chrome",
+    "name": "Google Chrome",
+    "category": "Browsers",
+    "winget_id": "Google.Chrome",
+    "summary": "The most used browser, with sync across your phone and other PCs.",
+    "license": "free",
+    "latest_release": "2026-12-17",
+    "version": "159.0.8154.108",
+    "recommended": true,
+    "sources": [
+      "https://ninite.com/",
+      "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/Google/Chrome"
+    ],
+    "presets": [
+      "essentials"
+    ],
+    "download": "https://www.google.com/chrome/"
+  },
+  {
+    "id": "whatsapp",
+    "name": "WhatsApp",
+    "category": "Chat and calls",
+    "winget_id": "9NKSQGP7F2NH",
+    "summary": "Your phone's chats, calls and files on the desktop.",
+    "license": "free",
+    "latest_release": "",
+    "version": "Microsoft Store",
+    "recommended": true,
+    "sources": [
+      "https://ninite.com/",
+      "https://www.whatsapp.com/download"
+    ],
+    "presets": [
+      "essentials"
+    ],
+    "download": "https://www.whatsapp.com/download"
+  },
+  {
+    "id": "discord",
+    "name": "Discord",
+    "category": "Chat and calls",
+    "winget_id": "Discord.Discord",
+    "summary": "Voice, video and text chat for friends, communities and gaming.",
+    "license": "freemium",
+    "latest_release": "2026-12-17",
+    "version": "1.0.9274",
+    "recommended": true,
+    "sources": [
+      "https://ninite.com/",
+      "https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/Discord/Discord"
+    ],
+    "presets": [
+      "essentials",
+      "gamer"
+    ],
+    "download": "https://discord.com/download"
+  },
+  {
+    "id": "telegram",
+    "name": "Telegram",
+    "category": "Chat and calls",
+    "winget_id": "Telegram.TelegramDesktop",
+    "summary": "Fast, cloud-synced messaging with large file sharing.",
+    "license": "open source",
+    "latest_release": "2026-12-11",
+    "version": "7.5.3",
+    "recommended": false,
+    "sources": [
+      "https://ninite.com/",
+      "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Telegram/TelegramDesktop"
+    ],
+    "presets": [],
+    "download": "https://desktop.telegram.org/"
+  },
+  {
+    "id": "zoom",
+    "name": "Zoom",
+    "category": "Chat and calls",
+    "winget_id": "Zoom.Zoom",
+    "summary": "Video meetings and calls for work and school.",
+    "license": "freemium",
+    "latest_release": "2026-12-09",
+    "version": "7.2.51704",
+    "recommended": false,
+    "sources": [
+      "https://ninite.com/",
+      "https://github.com/microsoft/winget-pkgs/tree/master/manifests/z/Zoom/Zoom"
+    ],
+    "presets": [],
+    "download": "https://zoom.us/download"
+  },
+  {
+    "id": "libreoffice",
+    "name": "LibreOffice",
+    "category": "Office and PDF",
+    "winget_id": "TheDocumentFoundation.LibreOffice",
+    "summary": "Free office suite that opens and saves Word, Excel and PowerPoint files.",
+    "license": "open source",
+    "latest_release": "2026-11-23",
+    "version": "26.8.3.1",
+    "recommended": true,
+    "sources": [
+      "https://ninite.com/",
+      "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/TheDocumentFoundation/LibreOffice"
+    ],
+    "presets": [
+      "essentials"
+    ],
+    "download": "https://www.libreoffice.org/download/"
+  },
+  {
+    "id": "onlyoffice",
+    "name": "ONLYOFFICE",
+    "category": "Office and PDF",
+    "winget_id": "ONLYOFFICE.DesktopEditors",
+    "summary": "Office editor with a familiar Microsoft-style layout and strong .docx support.",
+    "license": "open source",
+    "latest_release": "2026-10-13",
+    "version": "10.0.0",
+    "recommended": false,
+    "sources": [
+      "https://ninite.com/",
+      "https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/ONLYOFFICE/DesktopEditors"
+    ],
+    "presets": [],
+    "download": "https://www.onlyoffice.com/desktop.aspx"
+  },
+  {
+    "id": "sumatrapdf",
+    "name": "SumatraPDF",
+    "category": "Office and PDF",
+    "winget_id": "SumatraPDF.SumatraPDF",
+    "summary": "Tiny, fast reader for PDF, ePub and comic files.",
+    "license": "open source",
+    "latest_release": "2026-04-07",
+    "version": "3.6.1",
+    "recommended": true,
+    "sources": [
+      "https://ninite.com/",
+      "https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/SumatraPDF/SumatraPDF"
+    ],
+    "presets": [
+      "essentials",
+      "minimal"
+    ],
+    "download": "https://www.sumatrapdfreader.org/"
+  },
+  {
+    "id": "pdf24",
+    "name": "PDF24 Creator",
+    "category": "Office and PDF",
+    "winget_id": "geeksoftwareGmbH.PDF24Creator",
+    "summary": "Merge, split, compress and convert PDFs offline.",
+    "license": "free",
+    "latest_release": "2026-11-28",
+    "version": "11.36.1",
+    "recommended": false,
+    "sources": [
+      "https://ninite.com/",
+      "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/geeksoftwareGmbH/PDF24Creator"
+    ],
+    "presets": [],
+    "download": "https://www.pdf24.org/en/"
+  },
+  {
+    "id": "chatgpt",
+    "name": "ChatGPT",
+    "category": "AI assistants",
+    "winget_id": "9NT1R1C2HH7J",
+    "summary": "OpenAI's assistant as a desktop app with a quick-open shortcut.",
+    "license": "freemium",
+    "latest_release": "",
+    "version": "Microsoft Store",
+    "recommended": true,
+    "sources": [
+      "https://ninite.com/",
+      "https://chatgpt.com/download"
+    ],
+    "presets": [
+      "essentials"
+    ],
+    "download": "https://chatgpt.com/download"
+  },
+  {
+    "id": "claude",
+    "name": "Claude",
+    "category": "AI assistants",
+    "winget_id": "Anthropic.Claude",
+    "summary": "Anthropic's assistant for writing, research and coding help.",
+    "license": "freemium",
+    "latest_release": "2026-12-14",
+    "version": "19.9903.1",
+    "recommended": true,
+    "sources": [
+      "https://ninite.com/",
+      "https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Anthropic/Claude"
+    ],
+    "presets": [],
+    "download": "https://claude.ai/download"
+  },
+  {
+    "id": "spotify",
+    "name": "Spotify",
+    "category": "Media",
+    "winget_id": "Spotify.Spotify",
+    "summary": "Music and podcasts streaming with offline downloads on Premium.",
+    "license": "freemium",
+    "latest_release": "2026-12-17",
+    "version": "1.3.13.2972.g6a2b09afd11e",
+    "recommended": true,
+    "sources": [
+      "https://ninite.com/",
+      "https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/Spotify/Spotify"
+    ],
+    "presets": [
+      "essentials"
+    ],
+    "download": "https://www.spotify.com/download/windows/"
+  },
+  {
+    "id": "handbrake",
+    "name": "HandBrake",
+    "category": "Media",
+    "winget_id": "HandBrake.HandBrake",
+    "summary": "Convert and shrink videos with ready-made device presets.",
+    "license": "open source",
+    "latest_release": "2026-06-09",
+    "version": "1.11.2",
+    "recommended": false,
+    "sources": [
+      "https://ninite.com/",
+      "https://github.com/microsoft/winget-pkgs/tree/master/manifests/h/HandBrake/HandBrake"
+    ],
+    "presets": [],
+    "download": "https://handbrake.fr/"
+  },
+  {
+    "id": "audacity",
+    "name": "Audacity",
+    "category": "Media",
+    "winget_id": "Audacity.Audacity",
+    "summary": "Record and edit audio: podcasts, voice-overs and music.",
+    "license": "open source",
+    "latest_release": "2026-11-05",
+    "version": "4.0.2.263060742",
+    "recommended": false,
+    "sources": [
+      "https://ninite.com/",
+      "https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Audacity/Audacity"
+    ],
+    "presets": [],
+    "download": "https://www.audacityteam.org/download/"
+  },
+  {
+    "id": "gimp",
+    "name": "GIMP",
+    "category": "Design and photo",
+    "winget_id": "GIMP.GIMP.3",
+    "summary": "Full photo editor with layers, masks and retouching tools.",
+    "license": "open source",
+    "latest_release": "2026-11-04",
+    "version": "3.2.8.0",
+    "recommended": true,
+    "sources": [
+      "https://ninite.com/",
+      "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/GIMP/GIMP/3"
+    ],
+    "presets": [
+      "designer"
+    ],
+    "download": "https://www.gimp.org/downloads/"
+  },
+  {
+    "id": "paintnet",
+    "name": "Paint.NET",
+    "category": "Design and photo",
+    "winget_id": "dotPDN.PaintDotNet",
+    "summary": "Simple, fast image editor for quick edits with layers.",
+    "license": "free",
+    "latest_release": "2026-12-09",
+    "version": "5.2.1",
+    "recommended": true,
+    "sources": [
+      "https://ninite.com/",
+      "https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/dotPDN/PaintDotNet"
+    ],
+    "presets": [
+      "essentials"
+    ],
+    "download": "https://getpaint.net/"
+  },
+  {
+    "id": "krita",
+    "name": "Krita",
+    "category": "Design and photo",
+    "winget_id": "KDE.Krita",
+    "summary": "Digital painting and illustration with great brushes.",
+    "license": "open source",
+    "latest_release": "2026-11-25",
+    "version": "5.3.5.0",
+    "recommended": false,
+    "sources": [
+      "https://ninite.com/",
+      "https://github.com/microsoft/winget-pkgs/tree/master/manifests/k/KDE/Krita"
+    ],
+    "presets": [
+      "designer"
+    ],
+    "download": "https://krita.org/en/download/"
+  },
+  {
+    "id": "inkscape",
+    "name": "Inkscape",
+    "category": "Design and photo",
+    "winget_id": "Inkscape.Inkscape",
+    "summary": "Vector graphics for logos, icons and illustrations.",
+    "license": "open source",
+    "latest_release": "2026-05-11",
+    "version": "1.4.4",
+    "recommended": false,
+    "sources": [
+      "https://ninite.com/",
+      "https://github.com/microsoft/winget-pkgs/tree/master/manifests/i/Inkscape/Inkscape"
+    ],
+    "presets": [
+      "designer"
+    ],
+    "download": "https://inkscape.org/release/"
+  },
+  {
+    "id": "epic-games",
+    "name": "Epic Games Launcher",
+    "category": "Games",
+    "winget_id": "EpicGames.EpicGamesLauncher",
+    "summary": "Epic's game store, with free games every week.",
+    "license": "free",
+    "latest_release": "2026-09-24",
+    "version": "",
+    "recommended": false,
+    "sources": [
+      "https://ninite.com/",
+      "https://github.com/microsoft/winget-pkgs/tree/master/manifests/e/EpicGames/EpicGamesLauncher"
+    ],
+    "presets": [
+      "gamer"
+    ],
+    "download": "https://store.epicgames.com/download"
+  },
+  {
+    "id": "hwinfo",
+    "name": "HWiNFO",
+    "category": "PC health",
+    "winget_id": "REALiX.HWiNFO",
+    "summary": "Detailed hardware info plus live temperature and sensor readings.",
+    "license": "free",
+    "latest_release": "2026-11-21",
+    "version": "8.60",
+    "recommended": true,
+    "sources": [
+      "https://ninite.com/",
+      "https://github.com/microsoft/winget-pkgs/tree/master/manifests/r/REALiX/HWiNFO"
+    ],
+    "presets": [
+      "gamer"
+    ],
+    "download": "https://www.hwinfo.com/download/"
+  },
+  {
+    "id": "cpu-z",
+    "name": "CPU-Z",
+    "category": "PC health",
+    "winget_id": "CPUID.CPU-Z",
+    "summary": "Shows exactly which CPU, RAM and motherboard you have.",
+    "license": "free",
+    "latest_release": "2026-12-16",
+    "version": "",
+    "recommended": false,
+    "sources": [
+      "https://ninite.com/",
+      "https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/CPUID/CPU-Z"
+    ],
+    "presets": [
+      "gamer"
+    ],
+    "download": "https://www.cpuid.com/softwares/cpu-z.html"
+  },
+  {
+    "id": "crystaldiskinfo",
+    "name": "CrystalDiskInfo",
+    "category": "PC health",
+    "winget_id": "CrystalDewWorld.CrystalDiskInfo",
+    "summary": "Checks your SSD and hard drive health before they fail.",
+    "license": "open source",
+    "latest_release": "2026-11-20",
+    "version": "9.9.5",
+    "recommended": true,
+    "sources": [
+      "https://ninite.com/",
+      "https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/CrystalDewWorld/CrystalDiskInfo"
+    ],
+    "presets": [
+      "essentials"
+    ],
+    "download": "https://crystalmark.info/en/software/crystaldiskinfo/"
+  },
+  {
+    "id": "qbittorrent",
+    "name": "qBittorrent",
+    "category": "Utilities",
+    "winget_id": "qBittorrent.qBittorrent",
+    "summary": "Ad-free torrent client with built-in search.",
+    "license": "open source",
+    "latest_release": "2026-11-24",
+    "version": "5.3.1",
+    "recommended": false,
+    "sources": [
+      "https://ninite.com/",
+      "https://github.com/microsoft/winget-pkgs/tree/master/manifests/q/qBittorrent/qBittorrent"
+    ],
+    "presets": [],
+    "download": "https://www.qbittorrent.org/download"
+  },
+  {
+    "id": "google-drive",
+    "name": "Google Drive",
+    "category": "Utilities",
+    "winget_id": "Google.GoogleDrive",
+    "summary": "Sync files and photos with Google Drive as a normal folder.",
+    "license": "freemium",
+    "latest_release": "2026-12-16",
+    "version": "",
+    "recommended": false,
+    "sources": [
+      "https://ninite.com/",
+      "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/Google/GoogleDrive"
+    ],
+    "presets": [],
+    "download": "https://www.google.com/drive/download/"
+  },
+  {
+    "id": "teracopy",
+    "name": "TeraCopy",
+    "category": "Utilities",
+    "winget_id": "CodeSector.TeraCopy",
+    "summary": "Faster, safer file copying that verifies and resumes transfers.",
+    "license": "freemium",
+    "latest_release": "2026-10-10",
+    "version": "4.0.5",
+    "recommended": false,
+    "sources": [
+      "https://ninite.com/",
+      "https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/CodeSector/TeraCopy"
+    ],
+    "presets": [],
+    "download": "https://codesector.com/teracopy"
   }
 ]

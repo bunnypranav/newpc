@@ -4,7 +4,7 @@ import { readFile, readdir } from 'node:fs/promises'
 const apps = JSON.parse(await readFile(new URL('../data/apps.json', import.meta.url), 'utf8'))
 const icons = new Set((await readdir(new URL('../public/icons/', import.meta.url))).map((f) => f.replace(/\.\w+$/, '')))
 const SAFE_ID = /^[A-Za-z0-9][A-Za-z0-9.\-_+]{1,99}$/
-const PRESETS = ['developer', 'developer-no-ai', 'designer', 'minimal', 'gamer']
+const PRESETS = ['essentials', 'developer', 'developer-no-ai', 'designer', 'gamer', 'minimal']
 
 const errors = []
 const ids = new Set()
