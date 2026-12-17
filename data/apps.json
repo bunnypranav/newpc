@@ -985,7 +985,7 @@
     "version": "159.0.8154.108",
     "recommended": true,
     "sources": [
-      "https://ninite.com/",
+      "https://www.google.com/chrome/",
       "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/Google/Chrome"
     ],
     "presets": [
@@ -1004,8 +1004,8 @@
     "version": "Microsoft Store",
     "recommended": true,
     "sources": [
-      "https://ninite.com/",
-      "https://www.whatsapp.com/download"
+      "https://www.whatsapp.com/download",
+      "https://apps.microsoft.com/detail/9NKSQGP7F2NH"
     ],
     "presets": [
       "essentials"
@@ -1023,7 +1023,7 @@
     "version": "1.0.9274",
     "recommended": true,
     "sources": [
-      "https://ninite.com/",
+      "https://discord.com/download",
       "https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/Discord/Discord"
     ],
     "presets": [
@@ -1043,7 +1043,7 @@
     "version": "7.5.3",
     "recommended": false,
     "sources": [
-      "https://ninite.com/",
+      "https://desktop.telegram.org/",
       "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Telegram/TelegramDesktop"
     ],
     "presets": [],
@@ -1060,7 +1060,7 @@
     "version": "7.2.51704",
     "recommended": false,
     "sources": [
-      "https://ninite.com/",
+      "https://zoom.us/download",
       "https://github.com/microsoft/winget-pkgs/tree/master/manifests/z/Zoom/Zoom"
     ],
     "presets": [],
@@ -1077,7 +1077,7 @@
     "version": "26.8.3.1",
     "recommended": true,
     "sources": [
-      "https://ninite.com/",
+      "https://www.libreoffice.org/download/",
       "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/TheDocumentFoundation/LibreOffice"
     ],
     "presets": [
@@ -1096,7 +1096,7 @@
     "version": "10.0.0",
     "recommended": false,
     "sources": [
-      "https://ninite.com/",
+      "https://www.onlyoffice.com/desktop.aspx",
       "https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/ONLYOFFICE/DesktopEditors"
     ],
     "presets": [],
@@ -1113,7 +1113,7 @@
     "version": "3.6.1",
     "recommended": true,
     "sources": [
-      "https://ninite.com/",
+      "https://www.sumatrapdfreader.org/",
       "https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/SumatraPDF/SumatraPDF"
     ],
     "presets": [
@@ -1133,7 +1133,7 @@
     "version": "11.36.1",
     "recommended": false,
     "sources": [
-      "https://ninite.com/",
+      "https://www.pdf24.org/en/",
       "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/geeksoftwareGmbH/PDF24Creator"
     ],
     "presets": [],
@@ -1150,8 +1150,8 @@
     "version": "Microsoft Store",
     "recommended": true,
     "sources": [
-      "https://ninite.com/",
-      "https://chatgpt.com/download"
+      "https://chatgpt.com/download",
+      "https://apps.microsoft.com/detail/9NT1R1C2HH7J"
     ],
     "presets": [
       "essentials"
@@ -1169,7 +1169,7 @@
     "version": "19.9903.1",
     "recommended": true,
     "sources": [
-      "https://ninite.com/",
+      "https://claude.ai/download",
       "https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Anthropic/Claude"
     ],
     "presets": [],
@@ -1186,7 +1186,7 @@
     "version": "1.3.13.2972.g6a2b09afd11e",
     "recommended": true,
     "sources": [
-      "https://ninite.com/",
+      "https://www.spotify.com/download/windows/",
       "https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/Spotify/Spotify"
     ],
     "presets": [
@@ -1205,7 +1205,7 @@
     "version": "1.11.2",
     "recommended": false,
     "sources": [
-      "https://ninite.com/",
+      "https://handbrake.fr/",
       "https://github.com/microsoft/winget-pkgs/tree/master/manifests/h/HandBrake/HandBrake"
     ],
     "presets": [],
@@ -1222,7 +1222,7 @@
     "version": "4.0.2.263060742",
     "recommended": false,
     "sources": [
-      "https://ninite.com/",
+      "https://www.audacityteam.org/download/",
       "https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Audacity/Audacity"
     ],
     "presets": [],
@@ -1239,7 +1239,7 @@
     "version": "3.2.8.0",
     "recommended": true,
     "sources": [
-      "https://ninite.com/",
+      "https://www.gimp.org/downloads/",
       "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/GIMP/GIMP/3"
     ],
     "presets": [
@@ -1258,7 +1258,7 @@
     "version": "5.2.1",
     "recommended": true,
     "sources": [
-      "https://ninite.com/",
+      "https://getpaint.net/",
       "https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/dotPDN/PaintDotNet"
     ],
     "presets": [
@@ -1277,7 +1277,7 @@
     "version": "5.3.5.0",
     "recommended": false,
     "sources": [
-      "https://ninite.com/",
+      "https://krita.org/en/download/",
       "https://github.com/microsoft/winget-pkgs/tree/master/manifests/k/KDE/Krita"
     ],
     "presets": [
@@ -1296,7 +1296,7 @@
     "version": "1.4.4",
     "recommended": false,
     "sources": [
-      "https://ninite.com/",
+      "https://inkscape.org/release/",
       "https://github.com/microsoft/winget-pkgs/tree/master/manifests/i/Inkscape/Inkscape"
     ],
     "presets": [
@@ -1315,7 +1315,7 @@
     "version": "",
     "recommended": false,
     "sources": [
-      "https://ninite.com/",
+      "https://store.epicgames.com/download",
       "https://github.com/microsoft/winget-pkgs/tree/master/manifests/e/EpicGames/EpicGamesLauncher"
     ],
     "presets": [
@@ -1334,7 +1334,7 @@
     "version": "8.60",
     "recommended": true,
     "sources": [
-      "https://ninite.com/",
+      "https://www.hwinfo.com/download/",
       "https://github.com/microsoft/winget-pkgs/tree/master/manifests/r/REALiX/HWiNFO"
     ],
     "presets": [
@@ -1353,7 +1353,7 @@
     "version": "",
     "recommended": false,
     "sources": [
-      "https://ninite.com/",
+      "https://www.cpuid.com/softwares/cpu-z.html",
       "https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/CPUID/CPU-Z"
     ],
     "presets": [
@@ -1372,7 +1372,7 @@
     "version": "9.9.5",
     "recommended": true,
     "sources": [
-      "https://ninite.com/",
+      "https://crystalmark.info/en/software/crystaldiskinfo/",
       "https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/CrystalDewWorld/CrystalDiskInfo"
     ],
     "presets": [
@@ -1391,7 +1391,7 @@
     "version": "5.3.1",
     "recommended": false,
     "sources": [
-      "https://ninite.com/",
+      "https://www.qbittorrent.org/download",
       "https://github.com/microsoft/winget-pkgs/tree/master/manifests/q/qBittorrent/qBittorrent"
     ],
     "presets": [],
@@ -1408,7 +1408,7 @@
     "version": "",
     "recommended": false,
     "sources": [
-      "https://ninite.com/",
+      "https://www.google.com/drive/download/",
       "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/Google/GoogleDrive"
     ],
     "presets": [],
@@ -1425,7 +1425,7 @@
     "version": "4.0.5",
     "recommended": false,
     "sources": [
-      "https://ninite.com/",
+      "https://codesector.com/teracopy",
       "https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/CodeSector/TeraCopy"
     ],
     "presets": [],

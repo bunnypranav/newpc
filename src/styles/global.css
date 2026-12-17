@@ -15,8 +15,9 @@
   --card-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
   --shadow: 0 40px 100px -30px rgba(30, 50, 90, 0.35), 0 0 0 1px rgba(16, 24, 40, 0.05);
   --dock-bg: rgba(255, 255, 255, 0.78);
-  --wallpaper: url('/wallpaper-light.svg');
-  --wall-color: #dfe8f6;
+  --wallpaper: url('/bg-light.jpg');
+  --wall-color: #9cc3ea;
+  --wall-dim: 0;
   --radius: 14px;
   --font: 'Segoe UI Variable Text', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
   --mono: 'Cascadia Code', 'Cascadia Mono', ui-monospace, Consolas, monospace;
@@ -40,8 +41,9 @@
   --card-shadow: none;
   --shadow: 0 40px 100px -30px rgba(0, 0, 0, 0.9), 0 0 0 1px rgba(255, 255, 255, 0.07);
   --dock-bg: rgba(17, 17, 17, 0.82);
-  --wallpaper: url('/wallpaper-dark.svg');
-  --wall-color: #000000;
+  --wallpaper: url('/bg-dark.jpg');
+  --wall-color: #0b1c3d;
+  --wall-dim: 0.45;
   color-scheme: dark;
 }
 
@@ -61,8 +63,29 @@ body {
   font: 15px/1.5 var(--font);
   color: var(--text);
   -webkit-font-smoothing: antialiased;
-  /* The "desktop": a calm Windows-style wallpaper behind the app window. */
-  background: var(--wall-color) var(--wallpaper) center / cover no-repeat fixed;
+  background: var(--wall-color);
+}
+
+/* The "desktop": a nature photo on its own fixed layer. Unlike
+   background-attachment: fixed, this never repaints while scrolling. */
+body::before,
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+
+body::before {
+  background: var(--wall-color) var(--wallpaper) center / cover no-repeat;
+  transform: translateZ(0);
+}
+
+/* Darkens the photo in dark mode so it sits behind a black UI. */
+body::after {
+  background: #000;
+  opacity: var(--wall-dim);
 }
 
 a {
@@ -554,6 +577,9 @@ input {
 .cat {
   margin-top: 28px;
   scroll-margin-top: 80px;
+  /* Skip layout and paint for categories far off screen; keeps scrolling light. */
+  content-visibility: auto;
+  contain-intrinsic-size: auto 320px;
 }
 
 .cat h2 {

@@ -78,7 +78,12 @@ for (const a of apps) {
 export const byId = new Map(apps.map((a) => [a.id, a]))
 
 export const categories: Category[] = Object.entries(CATEGORY_META)
-  .map(([name, meta]) => ({ name, ...meta, apps: apps.filter((a) => a.category === name) }))
+  .map(([name, meta]) => ({
+    name,
+    ...meta,
+    // Recommended picks first; otherwise keep the curated order from apps.json.
+    apps: apps.filter((a) => a.category === name).sort((x, y) => Number(y.recommended) - Number(x.recommended)),
+  }))
   .filter((c) => c.apps.length > 0)
 
 export const categoryOf = (a: App) => categories.find((c) => c.name === a.category)!

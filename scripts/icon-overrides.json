@@ -8,7 +8,6 @@
     "komorebi":  "https://lgug2z.github.io/komorebi/",
     "auto-dark-mode":  "https://github.com/AutoDarkMode.png?size=256",
     "twinkle-tray":  "https://raw.githubusercontent.com/xanderfrangos/twinkle-tray/master/resources/appx/StoreLogo.scale-200.png",
-    "translucenttb":  "https://raw.githubusercontent.com/TranslucentTB/TranslucentTB/release/AppPackage/Assets-Release/Square150x150Logo.png",
     "everything":  "https://www.voidtools.com/favicon.ico",
     "flow-launcher":  "https://raw.githubusercontent.com/Flow-Launcher/Flow.Launcher/dev/Artworks/Logo/logo.svg",
     "quicklook":  "https://raw.githubusercontent.com/QL-Win/QuickLook/master/QuickLook.Appx/Images/Square44x44Logo.altform-unplated_targetsize-256.png",
@@ -18,8 +17,6 @@
     "alacritty":  "https://raw.githubusercontent.com/alacritty/alacritty/master/extra/logo/compat/alacritty-term.svg",
     "rio":  "https://raw.githubusercontent.com/raphamorim/rio/main/misc/logo.svg",
     "neovim":  "https://github.com/neovim.png?size=256",
-    "joplin":  "https://raw.githubusercontent.com/laurent22/joplin/dev/Assets/JoplinLogoBlue.svg",
-    "nanazip":  "https://raw.githubusercontent.com/M2Team/NanaZip/main/Assets/PreviewPackageAssets/Square44x44Logo.targetsize-256.png",
     "sharex":  "https://github.com/ShareX.png?size=256",
     "copyq":  "https://raw.githubusercontent.com/hluk/CopyQ/master/src/images/icon.svg",
     "mpv":  "https://raw.githubusercontent.com/mpv-player/mpv/master/etc/mpv-icon-8bit-128x128.png",
@@ -36,5 +33,11 @@
     "gimp":  "https://commons.wikimedia.org/wiki/Special:FilePath/The_GIMP_icon_-_gnome.svg",
     "onlyoffice":  "https://github.com/ONLYOFFICE.png?size=256",
     "discord":  "https://github.com/discord.png?size=256",
-    "google-drive":  "https://commons.wikimedia.org/wiki/Special:FilePath/Google_Drive_icon_(2020).svg"
+    "google-drive":  "https://commons.wikimedia.org/wiki/Special:FilePath/Google_Drive_icon_(2020).svg",
+    "krita":  "https://raw.githubusercontent.com/KDE/krita/master/krita/pics/branding/default/256-apps-krita.png",
+    "joplin":  "https://raw.githubusercontent.com/laurent22/joplin/dev/Assets/JoplinIcon.svg",
+    "spotify":  "https://github.com/spotify.png?size=256",
+    "translucenttb":  "https://raw.githubusercontent.com/TranslucentTB/TranslucentTB/release/AppPackage/Assets-Release/Square44x44Logo.targetsize-256_altform-unplated.png",
+    "zed":  "https://github.com/zed-industries.png?size=256",
+    "nanazip":  "https://raw.githubusercontent.com/M2Team/NanaZip/main/Assets/PackageAssets/Square44x44Logo.targetsize-256.png"
 }
