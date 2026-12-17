@@ -30,7 +30,10 @@ const lower = cat.label.toLowerCase()
     </p>
 
     <h2>Install the recommended {picks.length > 1 ? 'picks' : 'pick'}</h2>
-    <code class="cmd">{buildCommand(picks)}</code>
+    <div class="cmd-box">
+      <code class="cmd">{buildCommand(picks)}</code>
+      <button class="btn btn--sm" type="button" data-copy-cmd={buildCommand(picks)}>Copy</button>
+    </div>
     <p class="lede"><a href={`/#apps=${picks.map((a) => a.id).join(',')}`}>Open these in the picker</a> to add more apps.</p>
 
     <h2>All {lower}</h2>

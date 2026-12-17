@@ -62,57 +62,19 @@ const key = import.meta.env.PUBLIC_WEB3FORMS_KEY ?? ''
       <div class="form__actions">
         <button class="btn btn--primary" type="submit" disabled={!key}>Send submission</button>
         <p class="form__status" id="form-status" role="status" aria-live="polite">
-          {!key && 'Submissions open soon.'}
+          {!key && (
+            <>
+              Form submissions open soon — or{' '}
+              <a href="https://github.com/nAItiklearn/newpc/issues/new" rel="noopener noreferrer" target="_blank">
+                suggest an app on GitHub
+              </a>
+              .
+            </>
+          )}
         </p>
       </div>
     </form>
   </div>
 </Base>
 
-<script>
-  const form = document.getElementById('submit-form') as HTMLFormElement
-  const status = document.getElementById('form-status')!
-  const btn = form.querySelector('button[type="submit"]') as HTMLButtonElement
-
-  const setStatus = (msg: string, ok = false) => {
-    status.textContent = msg
-    status.dataset.state = ok ? 'ok' : 'error'
-  }
-
-  form.addEventListener('submit', async (e) => {
-    e.preventDefault()
-    const data = new FormData(form)
-    if (data.get('botcheck')) return
-
-    const name = String(data.get('app_name') ?? '').trim()
-    const url = String(data.get('app_url') ?? '').trim()
-    let validUrl = false
-    try {
-      validUrl = ['https:', 'http:'].includes(new URL(url).protocol)
-    } catch {}
-    if (!name) return setStatus('Add the app name.')
-    if (!validUrl) return setStatus('Add a full link that starts with https://')
-    if (!form.checkValidity()) return setStatus('Check the highlighted fields.')
-
-    btn.disabled = true
-    setStatus('Sending…', true)
-    try {
-      const res = await fetch(form.action, {
-        method: 'POST',
-        headers: { Accept: 'application/json' },
-        body: data,
-      })
-      const json = await res.json().catch(() => ({}))
-      if (res.ok && json.success) {
-        form.reset()
-        setStatus('Thanks. Your submission was sent.', true)
-      } else {
-        setStatus('That didn’t go through. Try again in a minute.')
-      }
-    } catch {
-      setStatus('No connection. Check your internet and try again.')
-    } finally {
-      btn.disabled = false
-    }
-  })
-</script>
+<script is:inline defer src="/submit.js"></script>

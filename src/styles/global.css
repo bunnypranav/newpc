@@ -1016,6 +1016,19 @@ dialog::backdrop {
   color: var(--faint);
 }
 
+.cmd-box {
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cmd-box .cmd {
+  margin-top: 0;
+  flex: 1;
+  min-width: 0;
+}
+
 .cmd {
   display: block;
   margin-top: 8px;

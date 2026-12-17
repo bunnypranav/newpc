@@ -61,22 +61,5 @@ const canonical = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin)
       </div>
     </div>
     <slot name="after" />
-    <script>
-      const btn = document.getElementById('theme-btn')!
-      const sync = () => {
-        const dark = document.documentElement.dataset.theme === 'dark'
-        btn.setAttribute('aria-label', `Switch to ${dark ? 'light' : 'dark'} theme`)
-      }
-      btn.addEventListener('click', () => {
-        const dark = document.documentElement.dataset.theme !== 'dark'
-        if (dark) document.documentElement.dataset.theme = 'dark'
-        else delete document.documentElement.dataset.theme
-        try {
-          localStorage.setItem('theme', dark ? 'dark' : 'light')
-        } catch {}
-        sync()
-      })
-      sync()
-    </script>
   </body>
 </html>

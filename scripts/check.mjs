@@ -31,6 +31,13 @@ if (buildCommand) {
 for (const p of PRESETS) if (!apps.some((a) => a.presets.includes(p))) errors.push(`empty preset ${p}`)
 const noIcon = apps.filter((a) => !icons.has(a.id)).map((a) => a.id)
 
+// Verify all comparison pairs reference existing app IDs.
+const appsTs = await readFile(new URL('../src/lib/apps.ts', import.meta.url), 'utf8')
+for (const [, a, b] of appsTs.matchAll(/\['([^']+)',\s*'([^']+)'\]/g)) {
+  if (!ids.has(a)) errors.push(`comparison references unknown id: ${a}`)
+  if (!ids.has(b)) errors.push(`comparison references unknown id: ${b}`)
+}
+
 console.log(`${apps.length} apps, ${icons.size} icons${noIcon.length ? ` (letter badge: ${noIcon.join(', ')})` : ''}`)
 if (errors.length) {
   console.error(errors.join('\n'))

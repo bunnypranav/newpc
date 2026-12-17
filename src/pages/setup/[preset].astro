@@ -25,7 +25,10 @@ const groups = categories.map((c) => ({ c, apps: list.filter((a) => a.category =
     <p class="lede">{list.length} apps that cover the basics. Paste the command into PowerShell, or <a href={`/#preset=${preset.id}`}>open it in the picker</a> to change it.</p>
 
     <h2>One command</h2>
-    <code class="cmd">{buildCommand(list)}</code>
+    <div class="cmd-box">
+      <code class="cmd">{buildCommand(list)}</code>
+      <button class="btn btn--sm" type="button" data-copy-cmd={buildCommand(list)}>Copy</button>
+    </div>
 
     {
       groups.map((g) => (
