@@ -1,40 +1,48 @@
 :root {
   --bg: #ffffff;
-  --panel: #f6f7f9;
+  --panel: #fbfbfc;
   --card: #ffffff;
-  --line: #e4e7ec;
-  --line-strong: #d0d5dd;
-  --text: #101828;
-  --muted: #5b6474;
-  --faint: #8a93a3;
+  --hover: #f4f5f7;
+  --line: #ececf0;
+  --line-strong: #dcdde3;
+  --text: #0b0c10;
+  --muted: #5d6170;
+  --faint: #9196a3;
   --accent: #2563eb;
-  --accent-soft: #eaf1ff;
+  --accent-soft: #eef3ff;
   --accent-text: #1d4ed8;
-  --code-bg: #f3f4f6;
-  --shadow: 0 30px 80px -20px rgba(16, 24, 40, 0.35), 0 0 0 1px rgba(16, 24, 40, 0.06);
-  --radius: 12px;
-  --font: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI Variable Text', 'Segoe UI', sans-serif;
-  --mono: ui-monospace, 'Cascadia Code', Consolas, monospace;
+  --code-bg: #f6f7f9;
+  --card-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
+  --shadow: 0 40px 100px -30px rgba(30, 50, 90, 0.35), 0 0 0 1px rgba(16, 24, 40, 0.05);
+  --dock-bg: rgba(255, 255, 255, 0.78);
+  --wallpaper: url('/wallpaper-light.svg');
+  --wall-color: #dfe8f6;
+  --radius: 14px;
+  --font: 'Segoe UI Variable Text', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --mono: 'Cascadia Code', 'Cascadia Mono', ui-monospace, Consolas, monospace;
   color-scheme: light;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #0f141c;
-    --panel: #0b0f17;
-    --card: #141a24;
-    --line: #232b38;
-    --line-strong: #323c4c;
-    --text: #e8ecf2;
-    --muted: #a2abba;
-    --faint: #737d8e;
-    --accent: #3b82f6;
-    --accent-soft: #15233d;
-    --accent-text: #8db4ff;
-    --code-bg: #0b0f17;
-    --shadow: 0 30px 80px -20px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(255, 255, 255, 0.06);
-    color-scheme: dark;
-  }
+:root[data-theme='dark'] {
+  --bg: #111318;
+  --panel: #0d0f13;
+  --card: #16191f;
+  --hover: #1c2027;
+  --line: #23272f;
+  --line-strong: #30353f;
+  --text: #ecedf0;
+  --muted: #a3a8b4;
+  --faint: #6f7582;
+  --accent: #3b82f6;
+  --accent-soft: #172440;
+  --accent-text: #8db4ff;
+  --code-bg: #0d0f13;
+  --card-shadow: none;
+  --shadow: 0 40px 100px -30px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(255, 255, 255, 0.06);
+  --dock-bg: rgba(22, 25, 31, 0.8);
+  --wallpaper: url('/wallpaper.svg');
+  --wall-color: #173a86;
+  color-scheme: dark;
 }
 
 *,
@@ -54,7 +62,7 @@ body {
   color: var(--text);
   -webkit-font-smoothing: antialiased;
   /* The "desktop": a calm Windows-style wallpaper behind the app window. */
-  background: #1f4fa8 url('/wallpaper.svg') center / cover no-repeat fixed;
+  background: var(--wall-color) var(--wallpaper) center / cover no-repeat fixed;
 }
 
 a {
@@ -157,13 +165,45 @@ input {
 
 .titlebar__nav a:hover,
 .titlebar__nav a[aria-current='page'] {
-  background: var(--line);
+  background: var(--hover);
   color: var(--text);
+}
+
+.theme-btn {
+  margin-left: auto;
+  width: 32px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.theme-btn:hover {
+  background: var(--hover);
+  color: var(--text);
+}
+
+.theme-btn svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* Show the icon for the theme you'd switch to. */
+.theme-btn .i-sun,
+:root[data-theme='dark'] .theme-btn .i-moon {
+  display: none;
+}
+
+:root[data-theme='dark'] .theme-btn .i-sun {
+  display: block;
 }
 
 /* Decorative Windows caption buttons */
 .caption {
-  margin-left: auto;
   display: flex;
   height: 100%;
 }
@@ -228,11 +268,12 @@ input {
 }
 
 .side-item:hover {
-  background: var(--line);
+  background: var(--hover);
 }
 
 .side-item[aria-pressed='true'] {
-  background: var(--line);
+  background: var(--accent-soft);
+  color: var(--accent-text);
   font-weight: 600;
 }
 
@@ -370,7 +411,7 @@ input {
 
 .btn--icon:hover {
   color: var(--text);
-  background: var(--line);
+  background: var(--hover);
 }
 
 .menu-btn {
@@ -438,44 +479,45 @@ input {
   position: sticky;
   top: 0;
   z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 8px 8px 16px;
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--bg);
-  padding: 12px 14px 14px;
+  box-shadow: var(--card-shadow);
 }
 
-.command__head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 8px;
-}
-
-.command__head h2 {
-  margin: 0;
-  font-size: 15px;
+.command__label {
+  flex: none;
+  font-size: 13px;
   font-weight: 600;
-}
-
-.command__actions {
-  display: flex;
-  gap: 2px;
+  color: var(--muted);
 }
 
 .command pre {
+  flex: 1;
+  min-width: 0;
   margin: 0;
-  padding: 12px 14px;
-  border-radius: 8px;
+  padding: 9px 12px;
+  border-radius: 9px;
   background: var(--code-bg);
-  font: 13px/1.6 var(--mono);
+  font: 13px/1.5 var(--mono);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.command.is-open pre {
   white-space: pre-wrap;
   word-break: break-word;
-  max-height: 120px;
+  max-height: 160px;
   overflow-y: auto;
 }
 
 .command pre::before {
-  content: 'PS> ';
+  content: '> ';
   color: var(--faint);
 }
 
@@ -483,11 +525,35 @@ input {
   color: var(--faint);
 }
 
+.command__actions {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.btn--sm {
+  height: 34px;
+  padding: 0 12px;
+  font-size: 13px;
+}
+
+.btn--ghost {
+  border-color: transparent;
+  background: none;
+  color: var(--muted);
+}
+
+.btn--ghost:hover {
+  background: var(--hover);
+  color: var(--text);
+}
+
 /* ---------- Categories + cards ---------- */
 
 .cat {
   margin-top: 28px;
-  scroll-margin-top: 170px;
+  scroll-margin-top: 80px;
 }
 
 .cat h2 {
@@ -517,15 +583,18 @@ input {
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--card);
+  box-shadow: var(--card-shadow);
+  transition: border-color 0.15s, box-shadow 0.15s, transform 0.15s;
 }
 
 .card:hover {
   border-color: var(--line-strong);
+  transform: translateY(-1px);
 }
 
 .card.is-on {
   border-color: var(--accent);
-  box-shadow: 0 0 0 1px var(--accent);
+  box-shadow: 0 0 0 1px var(--accent), 0 6px 16px -8px rgba(37, 99, 235, 0.35);
 }
 
 .card__toggle {
@@ -552,11 +621,9 @@ input {
   pointer-events: none;
 }
 
-@media (prefers-color-scheme: dark) {
-  .icon {
-    color: hsl(var(--h) 80% 82%);
-    background: hsl(var(--h) 35% 22%);
-  }
+:root[data-theme='dark'] .icon {
+  color: hsl(var(--h) 80% 82%);
+  background: hsl(var(--h) 35% 22%);
 }
 
 /* Real logos: no tinted tile, just the mark, like a desktop icon. */
@@ -780,16 +847,9 @@ dialog::backdrop {
   gap: 6px;
   padding: 8px 10px;
   border-radius: 14px;
-  background: rgba(243, 244, 246, 0.82);
+  background: var(--dock-bg);
   backdrop-filter: blur(20px) saturate(1.4);
-  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(255, 255, 255, 0.4) inset;
-}
-
-@media (prefers-color-scheme: dark) {
-  .taskbar {
-    background: rgba(20, 26, 36, 0.82);
-    box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(255, 255, 255, 0.08) inset;
-  }
+  box-shadow: 0 12px 32px -12px rgba(16, 24, 40, 0.35), 0 0 0 1px var(--line);
 }
 
 .taskbar__apps {
@@ -960,6 +1020,26 @@ dialog::backdrop {
   width: 22%;
 }
 
+.compare {
+  margin-top: 24px;
+}
+
+.compare thead th:not(:first-child) {
+  width: 39%;
+}
+
+.compare__app {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  color: var(--text);
+  font-weight: 600;
+}
+
+.compare__foot {
+  margin-top: 28px;
+}
+
 .crumbs {
   margin-bottom: 16px;
   font-size: 13px;
@@ -1039,6 +1119,23 @@ dialog::backdrop {
 
   .toolbar .btn--primary span {
     display: none;
+  }
+
+  .command {
+    flex-wrap: wrap;
+    padding: 10px;
+  }
+
+  .command__label {
+    display: none;
+  }
+
+  .command pre {
+    flex-basis: 100%;
+  }
+
+  .command__actions {
+    margin-left: auto;
   }
 
   .content {

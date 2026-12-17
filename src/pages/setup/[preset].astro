@@ -1,0 +1,41 @@
+---
+import Base from '../../layouts/Base.astro'
+import AppRow from '../../components/AppRow.astro'
+import { PRESETS, presetApps, categories } from '../../lib/apps'
+import { buildCommand } from '../../lib/command'
+
+export function getStaticPaths() {
+  return PRESETS.map((p) => ({ params: { preset: p.id }, props: { preset: p } }))
+}
+
+const { preset } = Astro.props as { preset: (typeof PRESETS)[number] }
+const list = presetApps(preset.id)
+const groups = categories.map((c) => ({ c, apps: list.filter((a) => a.category === c.name) })).filter((g) => g.apps.length)
+---
+
+<Base
+  title={`${preset.title}: ${list.length} apps, one command | WinFirst`}
+  description={`${preset.title}: ${list.map((a) => a.name).join(', ')}. Copy one winget command to install them all.`}
+  doc
+  nav="guides"
+>
+  <div class="doc">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/guides">Guides</a> / Setups</nav>
+    <h1>{preset.title}</h1>
+    <p class="lede">{list.length} apps that cover the basics. Paste the command into PowerShell, or <a href={`/#preset=${preset.id}`}>open it in the picker</a> to change it.</p>
+
+    <h2>One command</h2>
+    <code class="cmd">{buildCommand(list)}</code>
+
+    {
+      groups.map((g) => (
+        <>
+          <h2>{g.c.label}</h2>
+          <div class="rows">
+            {g.apps.map((a) => <AppRow app={a} />)}
+          </div>
+        </>
+      ))
+    }
+  </div>
+</Base>

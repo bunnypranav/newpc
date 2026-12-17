@@ -361,6 +361,14 @@ document.addEventListener('click', (e) => {
     writeHash()
     return copy(location.href, 'Share link copied.')
   }
+  if (t.closest('#expand')) {
+    const bar = $('#command-bar')
+    const open = bar.classList.toggle('is-open')
+    const btn = $('#expand')
+    btn.textContent = open ? 'Show less' : 'Show full'
+    btn.setAttribute('aria-expanded', String(open))
+    return
+  }
   if (t.closest('[data-download]')) return download()
   if (t.closest('#clear')) {
     activePreset = null

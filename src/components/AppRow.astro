@@ -1,0 +1,26 @@
+---
+import AppIcon from './AppIcon.astro'
+import type { App } from '../lib/apps'
+import { sourceLabel } from '../lib/apps'
+import { buildCommand } from '../lib/command'
+
+interface Props {
+  app: App
+}
+
+const { app } = Astro.props
+---
+
+<article class="row">
+  <AppIcon id={app.id} name={app.name} />
+  <div>
+    <h3>
+      {app.name}
+      {app.recommended && <span class="pill">Recommended</span>}
+    </h3>
+    <p>{app.summary}</p>
+    <div class="meta">{app.license} · v{app.version} · updated {app.latest_release} · {sourceLabel(app)}</div>
+    <code class="cmd">{buildCommand([app])}</code>
+  </div>
+  <a class="btn" href={app.download} target="_blank" rel="noopener noreferrer">Official site</a>
+</article>

@@ -9,3 +9,5 @@ Thumbs.db
 !.env.example
 .cortex/
 .vercel/
+.vercel
+.env*

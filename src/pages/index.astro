@@ -100,22 +100,19 @@ const presetJson = JSON.stringify(PRESETS.map((p) => p.id))
             <div class="stat"><b>{categories.length}</b><span>categories</span></div>
           </section>
 
-          <section class="command" aria-labelledby="cmd-title">
-            <div class="command__head">
-              <h2 id="cmd-title">Your command</h2>
-              <div class="command__actions">
-                <button class="btn btn--icon" type="button" data-share aria-label="Copy share link" title="Copy share link">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7" /><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7" /></svg>
-                </button>
-                <button class="btn btn--icon" type="button" data-download aria-label="Download .ps1 script" title="Download .ps1 script">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" /></svg>
-                </button>
-                <button class="btn btn--icon" type="button" data-copy aria-label="Copy command" title="Copy command">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="12" height="12" rx="2" /><path d="M5 15V5a2 2 0 0 1 2-2h10" /></svg>
-                </button>
-              </div>
-            </div>
+          <section class="command" id="command-bar" aria-label="Your install command">
+            <span class="command__label">Your command</span>
             <pre id="command" aria-live="polite"><span class="command__empty">Pick at least one app.</span></pre>
+            <div class="command__actions">
+              <button class="btn btn--sm btn--ghost" type="button" id="expand" aria-expanded="false" aria-controls="command">Show full</button>
+              <button class="btn btn--icon" type="button" data-share aria-label="Copy share link" title="Copy share link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7" /><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7" /></svg>
+              </button>
+              <button class="btn btn--icon" type="button" data-download aria-label="Download .ps1 script" title="Download .ps1 script">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" /></svg>
+              </button>
+              <button class="btn btn--sm btn--primary" type="button" data-copy>Copy</button>
+            </div>
           </section>
 
           {

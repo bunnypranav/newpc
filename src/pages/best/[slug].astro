@@ -1,0 +1,56 @@
+---
+import Base from '../../layouts/Base.astro'
+import AppRow from '../../components/AppRow.astro'
+import { categories, COMPARISONS, byId, type Category } from '../../lib/apps'
+import { buildCommand } from '../../lib/command'
+
+export function getStaticPaths() {
+  return categories.map((c) => ({ params: { slug: c.slug }, props: { cat: c } }))
+}
+
+const { cat } = Astro.props as { cat: Category }
+const recommended = cat.apps.filter((a) => a.recommended)
+const picks = recommended.length ? recommended : cat.apps.slice(0, 1)
+const pairs = COMPARISONS.filter(([a, b]) => byId.get(a)!.category === cat.name || byId.get(b)!.category === cat.name)
+const lower = cat.label.toLowerCase()
+---
+
+<Base
+  title={`Best ${lower} for Windows (${cat.apps.length} picks) | WinFirst`}
+  description={`The best ${lower} for a new Windows PC: ${cat.apps.map((a) => a.name).join(', ')}. Each installs with one winget command.`}
+  doc
+  nav="guides"
+>
+  <div class="doc">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/guides">Guides</a> / Best {lower}</nav>
+    <h1>Best {lower} for Windows</h1>
+    <p class="lede">
+      {cat.apps.length} actively maintained {lower} with official winget packages.
+      {recommended.length > 0 && <>Start with {recommended.map((a) => a.name).join(' and ')}.</>}
+    </p>
+
+    <h2>Install the recommended {picks.length > 1 ? 'picks' : 'pick'}</h2>
+    <code class="cmd">{buildCommand(picks)}</code>
+    <p class="lede"><a href={`/#apps=${picks.map((a) => a.id).join(',')}`}>Open these in the picker</a> to add more apps.</p>
+
+    <h2>All {lower}</h2>
+    <div class="rows">
+      {cat.apps.map((a) => <AppRow app={a} />)}
+    </div>
+
+    {
+      pairs.length > 0 && (
+        <>
+          <h2>Compare</h2>
+          <div class="chips">
+            {pairs.map(([a, b]) => (
+              <a href={`/compare/${a}-vs-${b}`}>
+                {byId.get(a)!.name} vs {byId.get(b)!.name}
+              </a>
+            ))}
+          </div>
+        </>
+      )
+    }
+  </div>
+</Base>

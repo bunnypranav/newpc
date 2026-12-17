@@ -1,0 +1,76 @@
+---
+import Base from '../../layouts/Base.astro'
+import AppIcon from '../../components/AppIcon.astro'
+import { COMPARISONS, byId, categoryOf, sourceLabel, type App } from '../../lib/apps'
+import { buildCommand } from '../../lib/command'
+
+export function getStaticPaths() {
+  return COMPARISONS.map(([a, b]) => ({
+    params: { pair: `${a}-vs-${b}` },
+    props: { a: byId.get(a)!, b: byId.get(b)! },
+  }))
+}
+
+const { a, b } = Astro.props as { a: App; b: App }
+const rows: [string, (x: App) => string][] = [
+  ['What it is', (x) => x.summary],
+  ['Category', (x) => categoryOf(x).label],
+  ['License', (x) => x.license],
+  ['Latest version', (x) => `${x.version} (${x.latest_release})`],
+  ['Installs from', (x) => sourceLabel(x)],
+  ['WinFirst pick', (x) => (x.recommended ? 'Recommended' : 'Alternative')],
+]
+const title = `${a.name} vs ${b.name} on Windows`
+---
+
+<Base
+  title={`${title} | WinFirst`}
+  description={`${a.name} vs ${b.name}: license, latest version and what each is for. Install either on Windows with one winget command.`}
+  doc
+  nav="guides"
+>
+  <div class="doc">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/guides">Guides</a> / Compare</nav>
+    <h1>{a.name} vs {b.name}</h1>
+    <p class="lede">Both are actively maintained and install with winget. Here's how they differ.</p>
+
+    <table class="table compare">
+      <thead>
+        <tr>
+          <th scope="col"></th>
+          {[a, b].map((x) => (
+            <th scope="col">
+              <span class="compare__app">
+                <AppIcon id={x.id} name={x.name} />
+                {x.name}
+              </span>
+            </th>
+          ))}
+        </tr>
+      </thead>
+      <tbody>
+        {
+          rows.map(([label, get]) => (
+            <tr>
+              <th scope="row">{label}</th>
+              <td>{get(a)}</td>
+              <td>{get(b)}</td>
+            </tr>
+          ))
+        }
+        <tr>
+          <th scope="row">Install</th>
+          {[a, b].map((x) => <td><code class="cmd">{buildCommand([x])}</code></td>)}
+        </tr>
+        <tr>
+          <th scope="row">Website</th>
+          {[a, b].map((x) => <td><a href={x.download} target="_blank" rel="noopener noreferrer">{new URL(x.download).hostname.replace(/^www\./, '')}</a></td>)}
+        </tr>
+      </tbody>
+    </table>
+
+    <p class="lede compare__foot">
+      Can't decide? <a href={`/#apps=${a.id},${b.id}`}>Install both</a> or see all <a href={`/best/${categoryOf(a).slug}`}>{categoryOf(a).label.toLowerCase()}</a>.
+    </p>
+  </div>
+</Base>

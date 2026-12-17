@@ -1,0 +1,33 @@
+---
+import Base from '../layouts/Base.astro'
+import { apps, categories, PRESETS, presetApps, COMPARISONS, byId } from '../lib/apps'
+---
+
+<Base
+  title="Windows setup guides: best apps by category and comparisons | WinFirst"
+  description="Guides for setting up a new Windows PC: the best apps in each category, side-by-side comparisons, and ready-made setups for developers, designers and gamers."
+  doc
+  nav="guides"
+>
+  <div class="doc">
+    <h1>Guides</h1>
+    <p class="lede">Short, factual pages for each category, preset and common choice. Every app links to its official site and installs with winget.</p>
+
+    <h2>Setups</h2>
+    <div class="chips">
+      {PRESETS.map((p) => <a href={`/setup/${p.id}`}>{p.label} · {presetApps(p.id).length} apps</a>)}
+    </div>
+
+    <h2>Best apps by category</h2>
+    <div class="chips">
+      {categories.map((c) => <a href={`/best/${c.slug}`}>{c.label} · {c.apps.length}</a>)}
+    </div>
+
+    <h2>Comparisons</h2>
+    <div class="chips">
+      {COMPARISONS.map(([a, b]) => <a href={`/compare/${a}-vs-${b}`}>{byId.get(a)!.name} vs {byId.get(b)!.name}</a>)}
+    </div>
+
+    <p class="lede compare__foot">{apps.length} apps in total. <a href="/">Open the picker</a> to build your install command.</p>
+  </div>
+</Base>
