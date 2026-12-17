@@ -224,7 +224,7 @@ input {
 
 .app {
   display: grid;
-  grid-template-columns: 236px 1fr;
+  grid-template-columns: 236px minmax(0, 1fr);
   min-height: 0;
 }
 
