@@ -1050,6 +1050,23 @@
     "download": "https://desktop.telegram.org/"
   },
   {
+    "id": "thunderbird",
+    "name": "Thunderbird",
+    "category": "Chat and calls",
+    "winget_id": "Mozilla.Thunderbird",
+    "summary": "Mozilla's free, open-source email client with calendar, contacts and built-in OpenPGP encryption.",
+    "license": "open source",
+    "latest_release": "2026-12-08",
+    "version": "162.0",
+    "recommended": false,
+    "sources": [
+      "https://www.thunderbird.net/en-US/thunderbird/all/",
+      "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Mozilla/Thunderbird"
+    ],
+    "presets": [],
+    "download": "https://www.thunderbird.net/en-US/thunderbird/all/"
+  },
+  {
     "id": "zoom",
     "name": "Zoom",
     "category": "Chat and calls",

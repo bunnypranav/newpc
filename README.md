@@ -4,7 +4,7 @@
 
 WinFirst is a free, open-source picker for a fresh Windows install. Choose apps from a curated list and get one `winget` command (or a `.ps1` script) that installs them all from their official sources. It's like [Install-First](https://installfirst.app/) for the Mac, or Ninite, but built on winget.
 
-- 76 popular, hand-checked apps in 15 categories, each with a release in the last 12 months and no known adware
+- 77 popular, hand-checked apps in 15 categories, each with a release in the last 12 months and no known adware
 - Presets: Essentials, Developer, Developer (no AI), Designer, Gamer, Minimal
 - Copy one command, download a `.ps1`, or share your picks as a link
 - No account and no tracking. Nothing runs on your PC until you paste the command yourself
